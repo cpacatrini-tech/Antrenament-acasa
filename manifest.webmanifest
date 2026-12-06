@@ -1,0 +1,19 @@
+{
+  "name": "Antrenament acasă pentru cățărat",
+  "short_name": "Cățărat Acasă",
+  "description": "Antrenament acasă pentru cățărat și bouldering, cu cronometru și voce în română.",
+  "lang": "ro",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF8F5",
+  "theme_color": "#FAF8F5",
+  "categories": ["health", "fitness", "sports"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

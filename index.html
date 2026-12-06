@@ -1,0 +1,1851 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#FAF8F5">
+    <meta name="description" content="Antrenament acasă pentru cățărat și bouldering: generator de sesiuni, cronometru cu semnale sonore, bibliotecă de exerciții și sfaturi de tehnică.">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Cățărat Acasă">
+    <title>Antrenament acasă pentru cățărat</title>
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Roboto Mono,Consolas,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.pointer-events-none{pointer-events:none}.visible{visibility:visible}.invisible{visibility:hidden}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0}.inset-x-0{left:0;right:0}.bottom-0{bottom:0}.left-1\/2{left:50%}.top-0{top:0}.top-1{top:.25rem}.z-30{z-index:30}.z-50{z-index:50}.z-\[60\]{z-index:60}.order-first{order:-9999}.col-span-2{grid-column:span 2/span 2}.-mx-4{margin-left:-1rem;margin-right:-1rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.ml-2{margin-left:.5rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-1\.5{margin-top:.375rem}.mt-2{margin-top:.5rem}.mt-2\.5{margin-top:.625rem}.mt-auto{margin-top:auto}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:.375rem}.h-10{height:2.5rem}.h-11{height:2.75rem}.h-16{height:4rem}.h-2{height:.5rem}.h-20{height:5rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.h-full{height:100%}.min-h-\[32px\]{min-height:32px}.min-h-\[40px\]{min-height:40px}.min-h-\[44px\]{min-height:44px}.min-h-\[48px\]{min-height:48px}.min-h-\[52px\]{min-height:52px}.min-h-screen{min-height:100vh}.w-1\.5{width:.375rem}.w-10{width:2.5rem}.w-11{width:2.75rem}.w-20{width:5rem}.w-28{width:7rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-full{width:100%}.w-max{width:-moz-max-content;width:max-content}.min-w-0{min-width:0}.max-w-3xl{max-width:48rem}.max-w-6xl{max-width:72rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-0\.5{gap:.125rem}.gap-1{gap:.25rem}.gap-1\.5{gap:.375rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-5{gap:1.25rem}.space-y-0\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.125rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.125rem*var(--tw-space-y-reverse))}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-1\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.375rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.375rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis}.truncate,.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.rounded-t-3xl{border-top-left-radius:1.5rem;border-top-right-radius:1.5rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-sage-500{--tw-border-opacity:1;border-color:rgb(92 130 107/var(--tw-border-opacity,1))}.border-sage-600{--tw-border-opacity:1;border-color:rgb(71 104 84/var(--tw-border-opacity,1))}.border-sand-100{--tw-border-opacity:1;border-color:rgb(243 239 234/var(--tw-border-opacity,1))}.border-sand-200{--tw-border-opacity:1;border-color:rgb(230 223 213/var(--tw-border-opacity,1))}.border-sand-300{--tw-border-opacity:1;border-color:rgb(212 200 184/var(--tw-border-opacity,1))}.border-slatestone-700{--tw-border-opacity:1;border-color:rgb(51 55 61/var(--tw-border-opacity,1))}.border-slatestone-800{--tw-border-opacity:1;border-color:rgb(35 38 43/var(--tw-border-opacity,1))}.border-slatestone-900{--tw-border-opacity:1;border-color:rgb(24 26 30/var(--tw-border-opacity,1))}.border-terracotta-200{--tw-border-opacity:1;border-color:rgb(243 203 187/var(--tw-border-opacity,1))}.border-terracotta-500{--tw-border-opacity:1;border-color:rgb(217 107 67/var(--tw-border-opacity,1))}.bg-ochre-500{--tw-bg-opacity:1;background-color:rgb(217 155 38/var(--tw-bg-opacity,1))}.bg-ochre-500\/15{background-color:rgba(217,155,38,.15)}.bg-sage-100{--tw-bg-opacity:1;background-color:rgb(226 236 229/var(--tw-bg-opacity,1))}.bg-sage-50{--tw-bg-opacity:1;background-color:rgb(243 247 244/var(--tw-bg-opacity,1))}.bg-sage-500{--tw-bg-opacity:1;background-color:rgb(92 130 107/var(--tw-bg-opacity,1))}.bg-sage-600{--tw-bg-opacity:1;background-color:rgb(71 104 84/var(--tw-bg-opacity,1))}.bg-sand-100{--tw-bg-opacity:1;background-color:rgb(243 239 234/var(--tw-bg-opacity,1))}.bg-sand-50{--tw-bg-opacity:1;background-color:rgb(250 248 245/var(--tw-bg-opacity,1))}.bg-sand-50\/95{background-color:hsla(36,33%,97%,.95)}.bg-slatestone-700{--tw-bg-opacity:1;background-color:rgb(51 55 61/var(--tw-bg-opacity,1))}.bg-slatestone-800{--tw-bg-opacity:1;background-color:rgb(35 38 43/var(--tw-bg-opacity,1))}.bg-slatestone-900{--tw-bg-opacity:1;background-color:rgb(24 26 30/var(--tw-bg-opacity,1))}.bg-slatestone-900\/70{background-color:rgba(24,26,30,.7)}.bg-slatestone-950{--tw-bg-opacity:1;background-color:rgb(17 18 21/var(--tw-bg-opacity,1))}.bg-slatestone-950\/60{background-color:rgba(17,18,21,.6)}.bg-terracotta-50{--tw-bg-opacity:1;background-color:rgb(253 245 242/var(--tw-bg-opacity,1))}.bg-terracotta-500{--tw-bg-opacity:1;background-color:rgb(217 107 67/var(--tw-bg-opacity,1))}.bg-terracotta-500\/20{background-color:rgba(217,107,67,.2)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-white\/95{background-color:hsla(0,0%,100%,.95)}.fill-current{fill:currentColor}.p-1{padding:.25rem}.p-2\.5{padding:.625rem}.p-3{padding:.75rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-8{padding:2rem}.px-1{padding-left:.25rem;padding-right:.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.pb-1{padding-bottom:.25rem}.pb-2{padding-bottom:.5rem}.pt-1{padding-top:.25rem}.pt-10{padding-top:2.5rem}.pt-2{padding-top:.5rem}.pt-3{padding-top:.75rem}.pt-5{padding-top:1.25rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Roboto Mono,Consolas,monospace}.font-sans{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial,sans-serif}.text-6xl{font-size:3.75rem;line-height:1}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[13px\]{font-size:13px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-.025em}.tracking-wider{letter-spacing:.05em}.tracking-widest{letter-spacing:.1em}.text-ochre-500{--tw-text-opacity:1;color:rgb(217 155 38/var(--tw-text-opacity,1))}.text-ochre-600{--tw-text-opacity:1;color:rgb(184 127 24/var(--tw-text-opacity,1))}.text-sage-400{--tw-text-opacity:1;color:rgb(127 164 141/var(--tw-text-opacity,1))}.text-sage-500{--tw-text-opacity:1;color:rgb(92 130 107/var(--tw-text-opacity,1))}.text-sage-600{--tw-text-opacity:1;color:rgb(71 104 84/var(--tw-text-opacity,1))}.text-sage-700{--tw-text-opacity:1;color:rgb(56 82 66/var(--tw-text-opacity,1))}.text-sand-100{--tw-text-opacity:1;color:rgb(243 239 234/var(--tw-text-opacity,1))}.text-sand-200{--tw-text-opacity:1;color:rgb(230 223 213/var(--tw-text-opacity,1))}.text-sand-300{--tw-text-opacity:1;color:rgb(212 200 184/var(--tw-text-opacity,1))}.text-sand-400{--tw-text-opacity:1;color:rgb(184 166 144/var(--tw-text-opacity,1))}.text-sand-50{--tw-text-opacity:1;color:rgb(250 248 245/var(--tw-text-opacity,1))}.text-slatestone-700{--tw-text-opacity:1;color:rgb(51 55 61/var(--tw-text-opacity,1))}.text-slatestone-800{--tw-text-opacity:1;color:rgb(35 38 43/var(--tw-text-opacity,1))}.text-slatestone-900{--tw-text-opacity:1;color:rgb(24 26 30/var(--tw-text-opacity,1))}.text-slatestone-950{--tw-text-opacity:1;color:rgb(17 18 21/var(--tw-text-opacity,1))}.text-terracotta-500{--tw-text-opacity:1;color:rgb(217 107 67/var(--tw-text-opacity,1))}.text-terracotta-600{--tw-text-opacity:1;color:rgb(194 85 47/var(--tw-text-opacity,1))}.text-terracotta-700{--tw-text-opacity:1;color:rgb(159 66 34/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.line-through{text-decoration-line:line-through}.underline-offset-2{text-underline-offset:2px}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.shadow-md{--tw-shadow:0 4px 6px -1px rgba(0,0,0,.1),0 2px 4px -2px rgba(0,0,0,.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color),0 2px 4px -2px var(--tw-shadow-color)}.shadow-md,.shadow-sm{box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color)}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}html{-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}body{overscroll-behavior-y:none}button{touch-action:manipulation}.tabular{font-variant-numeric:tabular-nums}.no-scrollbar{scrollbar-width:none}.no-scrollbar::-webkit-scrollbar{display:none}.pb-safe{padding-bottom:max(.5rem,env(safe-area-inset-bottom))}.pt-safe{padding-top:env(safe-area-inset-top)}.main-pad{padding-bottom:calc(5.5rem + env(safe-area-inset-bottom))}@media (min-width:768px){.main-pad{padding-bottom:2rem}}.toast-pos{bottom:calc(5.5rem + env(safe-area-inset-bottom))}@media (min-width:768px){.toast-pos{bottom:1.25rem}}.h-dvh-fix{height:100vh;height:100dvh}details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}details[open] .chev{transform:rotate(180deg)}@keyframes anim-pull{0%,to{transform:translateY(0)}50%{transform:translateY(-13px)}}@keyframes anim-push{0%,to{transform:translateY(0)}50%{transform:translateY(11px)}}@keyframes anim-pinch{0%,to{transform:scaleX(1)}50%{transform:scaleX(.84)}}@keyframes anim-core{0%,to{transform:rotate(0) translateY(0)}50%{transform:rotate(-6deg) translateY(-4px)}}@keyframes anim-hip{0%,to{transform:rotate(-16deg)}50%{transform:rotate(16deg)}}@keyframes anim-squat{0%,to{transform:translateY(0)}50%{transform:translateY(14px)}}.svg-anim-pull{animation:anim-pull 2.8s ease-in-out infinite}.svg-anim-pull,.svg-anim-push{transform-box:fill-box;transform-origin:center}.svg-anim-push{animation:anim-push 2.6s ease-in-out infinite}.svg-anim-pinch{animation:anim-pinch 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.svg-anim-core{animation:anim-core 2.8s ease-in-out infinite;transform-origin:50% 65%}.svg-anim-hip{animation:anim-hip 3s ease-in-out infinite;transform-origin:80px 82px}.svg-anim-squat{animation:anim-squat 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}.anim-paused *{animation-play-state:paused!important}.static-art *{animation:none!important}@media (prefers-reduced-motion:reduce){[class*=svg-anim-]{animation:none!important}*{transition-duration:0ms!important}}.hover\:underline:hover{text-decoration-line:underline}.active\:bg-terracotta-600:active{--tw-bg-opacity:1;background-color:rgb(194 85 47/var(--tw-bg-opacity,1))}.disabled\:opacity-40:disabled{opacity:.4}@media (min-width:640px){.sm\:order-1{order:1}.sm\:order-2{order:2}.sm\:inline{display:inline}.sm\:hidden{display:none}.sm\:h-24{height:6rem}.sm\:h-36{height:9rem}.sm\:w-28{width:7rem}.sm\:w-44{width:11rem}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-col{flex-direction:column}.sm\:justify-center{justify-content:center}.sm\:gap-4{gap:1rem}.sm\:p-4{padding:1rem}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:pt-8{padding-top:2rem}.sm\:text-center{text-align:center}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-xs{font-size:.75rem;line-height:1rem}}@media (min-width:768px){.md\:inset-auto{inset:auto}.md\:left-1\/2{left:50%}.md\:top-1\/2{top:50%}.md\:order-none{order:0}.md\:col-span-1{grid-column:span 1/span 1}.md\:block{display:block}.md\:flex{display:flex}.md\:hidden{display:none}.md\:w-56{width:14rem}.md\:w-\[28rem\]{width:28rem}.md\:flex-none{flex:none}.md\:shrink-0{flex-shrink:0}.md\:-translate-x-1\/2{--tw-translate-x:-50%}.md\:-translate-x-1\/2,.md\:-translate-y-1\/2{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.md\:-translate-y-1\/2{--tw-translate-y:-50%}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:items-center{align-items:center}.md\:justify-between{justify-content:space-between}.md\:gap-3{gap:.75rem}.md\:gap-4{gap:1rem}.md\:gap-5{gap:1.25rem}.md\:space-y-0>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0px*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0px*var(--tw-space-y-reverse))}.md\:rounded-3xl{border-radius:1.5rem}.md\:p-4{padding:1rem}}@media (min-width:1024px){.lg\:col-span-4{grid-column:span 4/span 4}.lg\:col-span-8{grid-column:span 8/span 8}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}}</style>
+</head>
+<body class="bg-sand-50 text-slatestone-900 font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- Antet -->
+    <header class="sticky top-0 z-30 bg-sand-50/95 backdrop-blur-md border-b border-sand-200 pt-safe">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-xl bg-slatestone-900 flex items-center justify-center shadow-sm shrink-0" aria-hidden="true">
+                    <svg class="w-6 h-6 text-terracotta-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M8 3l4 8 5-5 5 15H2L8 3z"/>
+                        <path d="M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19"/>
+                    </svg>
+                </div>
+                <div class="min-w-0">
+                    <h1 class="text-base sm:text-lg font-bold tracking-tight leading-tight truncate">Cățărat acasă</h1>
+                    <p class="text-xs text-slatestone-700 truncate">Antrenament pentru bouldering și trasee la sală</p>
+                </div>
+            </div>
+
+            <nav class="hidden md:flex items-center bg-sand-100 p-1 rounded-xl border border-sand-200 gap-1" aria-label="Secțiuni">
+                <button type="button" data-tab="generator" class="tab-top px-3 py-1.5 rounded-lg text-sm font-medium">Sesiune</button>
+                <button type="button" data-tab="library" class="tab-top px-3 py-1.5 rounded-lg text-sm font-medium">Exerciții</button>
+                <button type="button" data-tab="technique" class="tab-top px-3 py-1.5 rounded-lg text-sm font-medium">Tehnică</button>
+                <button type="button" data-tab="history" class="tab-top px-3 py-1.5 rounded-lg text-sm font-medium flex items-center gap-1.5">
+                    Istoric <span class="history-count bg-sage-600 text-white text-[10px] font-bold px-1.5 rounded-full">0</span>
+                </button>
+            </nav>
+
+            <button type="button" id="btn-install" onclick="openInstallSheet()" class="hidden shrink-0 px-3 py-2 rounded-xl bg-slatestone-900 text-white text-xs font-semibold">
+                Instalează
+            </button>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 pt-5 sm:pt-8 main-pad">
+
+        <!-- SESIUNE -->
+        <section id="view-generator" class="flex flex-col gap-5">
+            <div class="bg-white rounded-2xl border border-sand-200 p-4 sm:p-6 shadow-sm space-y-5">
+                <div>
+                    <h2 class="text-lg sm:text-xl font-bold">Setări antrenament</h2>
+                    <p class="text-sm text-slatestone-700 mt-0.5">Degete, tracțiuni, picioare și șolduri, core și antagoniști, toate în aceeași sesiune.</p>
+                </div>
+
+                <fieldset class="space-y-2">
+                    <legend class="text-sm font-semibold mb-2">Nivel</legend>
+                    <div class="grid grid-cols-3 gap-2 md:gap-3" id="level-selector">
+                        <button type="button" data-level="incepator" class="level-card text-left p-2.5 md:p-4 rounded-xl border-2 transition-colors">
+                            <span class="block font-bold text-[13px] sm:text-sm">Începător</span>
+                            <span class="block text-[11px] font-semibold text-sage-700 mt-0.5 leading-tight">V0–V2<span class="hidden sm:inline"> / </span><br class="sm:hidden">4–5c</span>
+                            <span class="hidden md:block text-xs text-slatestone-700 leading-relaxed mt-1.5">Tehnică de bază, mobilitate, core, picioare și anduranță generală.</span>
+                        </button>
+                        <button type="button" data-level="intermediar" class="level-card text-left p-2.5 md:p-4 rounded-xl border-2 transition-colors">
+                            <span class="block font-bold text-[13px] sm:text-sm">Intermediar</span>
+                            <span class="block text-[11px] font-semibold text-ochre-600 mt-0.5 leading-tight">V3–V5<span class="hidden sm:inline"> / </span><br class="sm:hidden">6a–6c+</span>
+                            <span class="hidden md:block text-xs text-slatestone-700 leading-relaxed mt-1.5">Forță de prindere, blocaje, high-steps și tensiune corporală.</span>
+                        </button>
+                        <button type="button" data-level="avansat" class="level-card text-left p-2.5 md:p-4 rounded-xl border-2 transition-colors">
+                            <span class="block font-bold text-[13px] sm:text-sm">Avansat</span>
+                            <span class="block text-[11px] font-semibold text-terracotta-700 mt-0.5 leading-tight">V6+<span class="hidden sm:inline"> / </span><br class="sm:hidden">7a+</span>
+                            <span class="hidden md:block text-xs text-slatestone-700 leading-relaxed mt-1.5">Putere explozivă, forță unilaterală și core avansat.</span>
+                        </button>
+                    </div>
+                </fieldset>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+                    <fieldset class="lg:col-span-8">
+                        <legend class="text-sm font-semibold mb-2">Echipament disponibil <span class="font-normal text-slatestone-700">(poți alege mai multe)</span></legend>
+                        <div class="flex flex-wrap gap-2" id="equipment-selector">
+                            <button type="button" data-eq="fara" aria-pressed="true" class="eq-chip min-h-[44px] px-3.5 py-2 rounded-xl text-sm font-medium border transition-colors">Fără echipament</button>
+                            <button type="button" data-eq="benzi" aria-pressed="true" class="eq-chip min-h-[44px] px-3.5 py-2 rounded-xl text-sm font-medium border transition-colors">Benzi elastice</button>
+                            <button type="button" data-eq="gantere" aria-pressed="true" class="eq-chip min-h-[44px] px-3.5 py-2 rounded-xl text-sm font-medium border transition-colors">Gantere 2 kg</button>
+                            <button type="button" data-eq="minge" aria-pressed="true" class="eq-chip min-h-[44px] px-3.5 py-2 rounded-xl text-sm font-medium border transition-colors">Minge de strâns</button>
+                        </div>
+                    </fieldset>
+                    <fieldset class="lg:col-span-4">
+                        <legend class="text-sm font-semibold mb-2">Durată</legend>
+                        <div class="grid grid-cols-3 gap-2" id="duration-selector">
+                            <button type="button" data-dur="10" class="dur-btn min-h-[44px] rounded-xl text-sm font-semibold border transition-colors">10 min</button>
+                            <button type="button" data-dur="20" class="dur-btn min-h-[44px] rounded-xl text-sm font-semibold border transition-colors">20 min</button>
+                            <button type="button" data-dur="30" class="dur-btn min-h-[44px] rounded-xl text-sm font-semibold border transition-colors">30 min</button>
+                        </div>
+                    </fieldset>
+                </div>
+            </div>
+
+            <!-- Rezumat + start -->
+            <div class="order-first md:order-none bg-slatestone-900 text-sand-50 rounded-2xl p-4 sm:p-6 shadow-md space-y-4 md:flex md:items-center md:justify-between md:space-y-0 md:gap-4">
+                <div class="space-y-1.5 min-w-0">
+                    <p id="session-summary-meta" class="text-xs text-sand-300">—</p>
+                    <h3 id="session-title" class="text-base sm:text-xl font-bold text-white leading-snug">—</h3>
+                    <div class="flex items-center gap-3 pt-1">
+                        <div class="flex-1 md:w-56 md:flex-none bg-slatestone-700 rounded-full h-2 overflow-hidden" role="progressbar" aria-label="Progres sesiune">
+                            <div id="session-checklist-progress" class="bg-sage-500 h-full transition-all duration-300" style="width:0%"></div>
+                        </div>
+                        <span id="session-checklist-text" class="text-xs text-sand-300 font-medium tabular shrink-0">0 / 0</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-2 md:flex md:shrink-0">
+                    <button type="button" onclick="generateSession(true)" class="min-h-[48px] px-4 rounded-xl bg-slatestone-800 border border-slatestone-700 text-sand-100 text-sm font-semibold flex items-center justify-center gap-2">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+                        Altă variantă
+                    </button>
+                    <button type="button" onclick="openLiveMode()" class="min-h-[48px] px-5 rounded-xl bg-terracotta-500 active:bg-terracotta-600 text-white text-sm font-bold shadow-md flex items-center justify-center gap-2">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                        Începe
+                    </button>
+                    <button type="button" onclick="saveCurrentWorkoutToHistory()" class="col-span-2 md:col-span-1 min-h-[44px] px-4 rounded-xl text-sand-300 text-xs font-semibold underline-offset-2 hover:underline">
+                        Salvează în istoric ce am făcut
+                    </button>
+                </div>
+            </div>
+
+            <div id="session-blocks-container" class="space-y-5"></div>
+        </section>
+
+        <!-- EXERCIȚII -->
+        <section id="view-library" class="hidden space-y-4">
+            <div>
+                <h2 class="text-lg sm:text-xl font-bold">Exerciții</h2>
+                <p class="text-sm text-slatestone-700">Toate exercițiile, pe grupe. Oricare poate fi pornit separat, cu cronometru.</p>
+            </div>
+            <div class="-mx-4 px-4 overflow-x-auto no-scrollbar">
+                <div class="flex gap-2 w-max" id="library-category-filters">
+                    <button type="button" data-cat="toate" class="lib-cat-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Toate</button>
+                    <button type="button" data-cat="incalzire" class="lib-cat-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Încălzire</button>
+                    <button type="button" data-cat="degete" class="lib-cat-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Degete și antebrațe</button>
+                    <button type="button" data-cat="tractiune" class="lib-cat-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Tracțiune</button>
+                    <button type="button" data-cat="picioare" class="lib-cat-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Picioare și șolduri</button>
+                    <button type="button" data-cat="core" class="lib-cat-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Core</button>
+                    <button type="button" data-cat="antagonisti" class="lib-cat-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Antagoniști</button>
+                </div>
+            </div>
+            <div id="library-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4"></div>
+        </section>
+
+        <!-- TEHNICĂ -->
+        <section id="view-technique" class="hidden space-y-4">
+            <div>
+                <h2 class="text-lg sm:text-xl font-bold">Tehnică la sală</h2>
+                <p class="text-sm text-slatestone-700">Forța fără tehnică te obosește repede. Principii de aplicat pe perete.</p>
+            </div>
+            <div class="-mx-4 px-4 overflow-x-auto no-scrollbar">
+                <div class="flex gap-2 w-max" id="tech-filters">
+                    <button type="button" data-tech="toate" class="tech-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Toate</button>
+                    <button type="button" data-tech="abordare" class="tech-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Abordarea traseului</button>
+                    <button type="button" data-tech="postura" class="tech-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Postură</button>
+                    <button type="button" data-tech="picioare_treceri" class="tech-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Picioare și treceri</button>
+                    <button type="button" data-tech="prinderi" class="tech-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Prinderi</button>
+                    <button type="button" data-tech="siguranta" class="tech-btn min-h-[40px] px-3.5 rounded-xl text-sm font-medium whitespace-nowrap">Cădere și siguranță</button>
+                </div>
+            </div>
+            <div id="technique-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-5"></div>
+        </section>
+
+        <!-- ISTORIC -->
+        <section id="view-history" class="hidden space-y-4">
+            <div class="flex items-start justify-between gap-3">
+                <div>
+                    <h2 class="text-lg sm:text-xl font-bold">Istoric</h2>
+                    <p class="text-sm text-slatestone-700">Sesiunile se păstrează doar pe acest telefon.</p>
+                </div>
+                <button type="button" onclick="clearHistory()" id="btn-clear-history" class="shrink-0 min-h-[40px] text-xs font-semibold text-terracotta-600 px-3 rounded-xl border border-terracotta-200">
+                    Șterge tot
+                </button>
+            </div>
+            <div class="grid grid-cols-3 gap-2 sm:gap-4">
+                <div class="bg-white p-3 sm:p-4 rounded-2xl border border-sand-200">
+                    <span class="text-[11px] sm:text-xs text-slatestone-700 block">Sesiuni</span>
+                    <span id="stat-total-sessions" class="text-xl sm:text-2xl font-bold mt-1 block tabular">0</span>
+                </div>
+                <div class="bg-white p-3 sm:p-4 rounded-2xl border border-sand-200">
+                    <span class="text-[11px] sm:text-xs text-slatestone-700 block">Minute</span>
+                    <span id="stat-total-minutes" class="text-xl sm:text-2xl font-bold text-sage-600 mt-1 block tabular">0</span>
+                </div>
+                <div class="bg-white p-3 sm:p-4 rounded-2xl border border-sand-200">
+                    <span class="text-[11px] sm:text-xs text-slatestone-700 block">Ultimul nivel</span>
+                    <span id="stat-last-level" class="text-sm sm:text-lg font-bold text-terracotta-600 mt-1 block leading-tight">—</span>
+                </div>
+            </div>
+            <div id="history-list" class="space-y-2.5"></div>
+        </section>
+
+        <p class="text-xs text-slatestone-700 text-center pt-10 pb-2">Oprește imediat exercițiul dacă simți durere ascuțită în tendoanele degetelor (pulleys). · v1.1</p>
+    </main>
+
+    <!-- Navigare jos (telefon) -->
+    <nav class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur-md border-t border-sand-200 pb-safe" aria-label="Secțiuni">
+        <div class="grid grid-cols-4">
+            <button type="button" data-tab="generator" class="tab-bottom flex flex-col items-center gap-0.5 pt-2 pb-1 text-[11px] font-semibold">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M9 2h6"/></svg>
+                Sesiune
+            </button>
+            <button type="button" data-tab="library" class="tab-bottom flex flex-col items-center gap-0.5 pt-2 pb-1 text-[11px] font-semibold">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h14v16H6.5A2.5 2.5 0 0 0 4 21.5"/><path d="M20 19v3H6.5"/></svg>
+                Exerciții
+            </button>
+            <button type="button" data-tab="technique" class="tab-bottom flex flex-col items-center gap-0.5 pt-2 pb-1 text-[11px] font-semibold">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3l4 8 5-5 5 15H2L8 3z"/></svg>
+                Tehnică
+            </button>
+            <button type="button" data-tab="history" class="tab-bottom relative flex flex-col items-center gap-0.5 pt-2 pb-1 text-[11px] font-semibold">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>
+                Istoric
+                <span class="history-count absolute top-1 left-1/2 ml-2 bg-sage-600 text-white text-[10px] font-bold px-1.5 rounded-full">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOD LIVE -->
+    <div id="live-modal" class="fixed inset-0 z-50 hidden bg-slatestone-950 text-sand-50 flex-col h-dvh-fix" role="dialog" aria-modal="true" aria-labelledby="live-ex-title">
+        <div class="pt-safe shrink-0">
+            <div class="max-w-3xl w-full mx-auto px-4 py-3 flex items-center justify-between gap-2 border-b border-slatestone-800">
+                <span id="live-step-counter" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-terracotta-500/20 text-terracotta-500 tabular truncate">—</span>
+                <div class="flex items-center gap-2 shrink-0">
+                    <button type="button" onclick="toggleAudio()" id="btn-audio-toggle" class="w-11 h-11 rounded-xl bg-slatestone-800 flex items-center justify-center" aria-label="Sunet">
+                        <svg id="icon-audio-on" class="w-5 h-5 text-sage-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                        <svg id="icon-audio-off" class="w-5 h-5 text-sand-400 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                    </button>
+                    <button type="button" onclick="closeLiveMode()" class="h-11 px-4 rounded-xl bg-slatestone-800 text-sand-200 text-sm font-medium">Închide</button>
+                </div>
+            </div>
+            <div class="max-w-3xl w-full mx-auto px-4 pt-2">
+                <div class="w-full bg-slatestone-800 h-1.5 rounded-full overflow-hidden">
+                    <div id="live-global-progress" class="bg-terracotta-500 h-full transition-all duration-300" style="width:0%"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex-1 overflow-y-auto">
+            <div class="max-w-3xl w-full mx-auto px-4 py-4 space-y-4">
+                <div class="text-center space-y-1.5">
+                    <span id="live-block-badge" class="inline-block text-xs font-semibold px-2.5 py-1 rounded-lg bg-slatestone-800 text-terracotta-500">—</span>
+                    <h2 id="live-ex-title" class="text-lg sm:text-2xl font-bold text-white leading-tight">—</h2>
+                    <div class="flex flex-wrap items-center justify-center gap-2">
+                        <p id="live-set-indicator" class="text-sm text-sand-300 font-medium tabular">—</p>
+                        <span id="live-limb-badge" class="hidden"></span>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 items-stretch">
+                    <div class="bg-slatestone-900 border border-slatestone-800 rounded-2xl p-4 flex flex-col items-center justify-center text-center gap-3 sm:order-2">
+                        <span id="live-phase-label" class="text-xs font-bold uppercase tracking-widest text-sage-500">Execuție</span>
+                        <div id="live-timer-display" class="text-6xl font-mono font-bold text-white tabular leading-none" aria-live="off">00:30</div>
+                        <div class="w-full bg-slatestone-800 h-2 rounded-full overflow-hidden">
+                            <div id="live-timer-bar" class="bg-sage-500 h-full" style="width:100%"></div>
+                        </div>
+                        <div class="flex items-center gap-2 w-full">
+                            <button type="button" onclick="toggleTimer()" id="btn-timer-toggle" class="flex-1 min-h-[52px] rounded-xl bg-terracotta-500 text-white text-base font-bold">
+                                <span id="timer-toggle-text">Pornește</span>
+                            </button>
+                            <button type="button" onclick="resetCurrentTimer()" class="min-h-[52px] px-4 rounded-xl bg-slatestone-800 text-sand-200 text-sm font-semibold">Reset</button>
+                        </div>
+                    </div>
+                    <div class="bg-slatestone-900 border border-slatestone-800 rounded-2xl p-3 flex sm:flex-col items-center gap-3 sm:justify-center sm:order-1">
+                        <div id="live-ex-graphic" class="w-28 h-20 sm:w-44 sm:h-36 shrink-0 flex items-center justify-center"></div>
+                        <span id="live-graphic-caption" class="text-xs font-medium text-sand-300 sm:text-center">—</span>
+                    </div>
+                </div>
+
+                <div class="bg-slatestone-900/70 border border-slatestone-800 rounded-2xl p-4 space-y-2.5">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="text-ochre-500 text-sm font-semibold">Cum execuți corect</span>
+                                            </div>
+                    <div id="live-ex-steps" class="space-y-1.5 text-sm text-sand-200 leading-relaxed"></div>
+                    <p id="live-ex-cue" class="text-sm text-sage-400 font-medium"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="shrink-0 border-t border-slatestone-800 bg-slatestone-950 pb-safe">
+            <div class="max-w-3xl w-full mx-auto px-4 pt-3 flex items-center justify-between gap-3">
+                <button type="button" onclick="prevLiveExercise()" id="btn-live-prev" class="min-h-[48px] px-4 rounded-xl bg-slatestone-800 disabled:opacity-40 text-sand-200 text-sm font-semibold">← Înapoi</button>
+                <button type="button" onclick="completeAndNextLiveExercise()" id="btn-live-next" class="flex-1 min-h-[48px] px-4 rounded-xl bg-sage-600 text-white text-sm font-bold flex items-center justify-center gap-2">
+                    <span id="btn-live-next-text">Gata, următorul</span>
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Instalare pe telefon -->
+    <div id="install-sheet" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-labelledby="install-title">
+        <div class="absolute inset-0 bg-slatestone-950/60" onclick="closeInstallSheet()"></div>
+        <div class="absolute inset-x-0 bottom-0 md:inset-auto md:top-1/2 md:left-1/2 md:-translate-x-1/2 md:-translate-y-1/2 md:w-[28rem] bg-white rounded-t-3xl md:rounded-3xl p-5 pb-safe space-y-4 shadow-md">
+            <div class="flex items-center justify-between">
+                <h2 id="install-title" class="text-lg font-bold">Instalează pe telefon</h2>
+                <button type="button" onclick="closeInstallSheet()" class="w-10 h-10 rounded-xl bg-sand-100 text-lg" aria-label="Închide">×</button>
+            </div>
+            <p class="text-sm text-slatestone-700">După instalare, aplicația se deschide ca o aplicație normală, pe tot ecranul, și merge și fără internet.</p>
+            <button type="button" id="btn-install-native" onclick="triggerNativeInstall()" class="hidden w-full min-h-[48px] rounded-xl bg-terracotta-500 text-white font-bold">Instalează acum</button>
+            <div class="space-y-3 text-sm">
+                <div class="bg-sand-50 rounded-xl p-3 border border-sand-200">
+                    <p class="font-semibold mb-1">Android (Chrome)</p>
+                    <p class="text-slatestone-700">Meniul ⋮ din dreapta sus → <strong>Instalează aplicația</strong> sau <strong>Adaugă pe ecranul de pornire</strong>.</p>
+                </div>
+                <div class="bg-sand-50 rounded-xl p-3 border border-sand-200">
+                    <p class="font-semibold mb-1">iPhone (Safari)</p>
+                    <p class="text-slatestone-700">Butonul Partajează (pătratul cu săgeată) → <strong>Adaugă pe ecranul principal</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast-container" class="fixed toast-pos inset-x-0 z-[60] flex flex-col items-center gap-2 pointer-events-none px-4" aria-live="polite"></div>
+
+    <script>
+'use strict';
+
+// ==========================================
+// 1. DATE (exerciții și ghiduri de tehnică)
+// ==========================================
+const TECHNIQUE_GUIDES = [
+    {
+        topic: 'abordare',
+        topicLabel: 'Abordarea traseului',
+        title: 'Citirea traseului de jos (Route reading)',
+        summary: 'Înainte să pui mâna pe prima priză, vizualizează întreaga secvență de mișcări de la start până la top.',
+        points: [
+            'Identifică prizele de start (marcate cu bandă) și priza finală (TOP – se ține controlat cu ambele mâini 2 secunde).',
+            'Urmărește poziția prizelor de picior: adesea picioarele dictează ce mână trebuie să mute prima.',
+            'Anticipează punctul cheie (crux-ul) și decide dinainte dacă ai nevoie de un heel-hook, drop-knee sau schimbare de picior (foot swap).'
+        ]
+    },
+    {
+        topic: 'postura',
+        topicLabel: 'Postură și echilibru',
+        title: 'Brațe întinse și șoldurile aproape de perete',
+        summary: 'Cățărarea eficientă se face cu scheletul și picioarele, nu atârnând cu brațele îndoite.',
+        points: [
+            'Menține brațele întinse ori de câte ori te odihnești sau cauți următoarea priză de picior; bicepsul obosește rapid dacă stai blocat.',
+            'Rotește un șold spre perete (hip-in / twist-lock) pentru a câștiga alonjă fără să tragi suplimentar din brațe.',
+            'Coboară călcâiele pe prizele oblice (slopers) pentru a mări suprafața de frecare a tălpii.'
+        ]
+    },
+    {
+        topic: 'picioare_treceri',
+        topicLabel: 'Picioare și treceri',
+        title: 'Tehnici esențiale: Flagging, Heel-Hook și Drop-Knee',
+        summary: 'Folosește picioarele ca contragreutate și puncte de tracțiune pentru a preveni desprinderea de pe perete (barn-door).',
+        points: [
+            'Flagging (balansare de echilibru): întinde un picior în lateral fără a-l pune pe o priză pentru a echilibra centrul de greutate.',
+            'Heel-hook: așază călcâiul pe o priză laterală sau la nivelul șoldului și trage activ din bicepsul femural pentru a te lipi de perete.',
+            'Drop-knee (egiptean): rotește genunchiul spre interior și în jos pentru a bloca bazinul în perete pe trasee surplombante.'
+        ]
+    },
+    {
+        topic: 'prinderi',
+        topicLabel: 'Tipuri de prinderi',
+        title: 'Cum apuci corect Jugs, Crimps, Slopers și Pinches',
+        summary: 'Fiecare formă de priză necesită un unghi diferit al încheieturii și al centrului de greutate.',
+        points: [
+            'Open-hand / Half-crimp: preferă priza deschisă sau la 90° pe reglete mici; evită full-crimp (cu degetul mare peste arătător) până când tendoanele sunt bine adaptate.',
+            'Slopers (prize rotunjite): coboară centrul de greutate exact sub priză și apasă cu toată palma și degetele întinse.',
+            'Pinch (pensă): strânge activ cu degetul mare opus celorlalte patru degete și aliniază antebrațul pe direcția de tracțiune.'
+        ]
+    },
+    {
+        topic: 'siguranta',
+        topicLabel: 'Cădere și siguranță',
+        title: 'Aterizarea corectă pe saltea la bouldering',
+        summary: 'Majoritatea accidentărilor la sală apar la aterizare, nu în timpul mișcărilor pe perete.',
+        points: [
+            'Verifică întotdeauna zona de aterizare înainte de a urca și nu trece niciodată pe sub alți cățărători aflați pe perete.',
+            'La cădere, aterizează pe ambele tălpi cu genunchii ușor îndoiți, apoi rulează controlat pe spate cu bărbia în piept și brațele încrucișate la piept.',
+            'Nu pune niciodată palmele întinse în spate pentru a opri căderea.'
+        ]
+    }
+];
+
+const EXERCISES_DB = [
+    // --- BLOC 1: ÎNCĂLZIRE ȘI MOBILITATE ---
+    {
+        id: 'inc-1',
+        category: 'incalzire',
+        categoryName: 'Încălzire și mobilitate',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'fara',
+        unilateralType: null,
+        title: 'Activare scapulară în patrupedie (Scapula push-ups)',
+        sets: 2,
+        workSec: 30,
+        restSec: 10,
+        repsText: '12 repetări lente',
+        description: 'Din poziția pe palme și genunchi, coboară pieptul apropiind omoplații fără să îndoi coatele, apoi împinge puternic în sol.',
+        steps: [
+            '1. Poziție de start: sprijină-te pe palme și genunchi, cu palmele exact sub umeri și coatele blocate drepte.',
+            '2. Coborâre: lasă pieptul să coboare 4–5 cm între brațe apropiind omoplații unul de celălalt.',
+            '3. Împingere: împinge puternic palmele în podea depărtând omoplații și rotunjind ușor spatele sus.'
+        ],
+        cues: 'Coatele rămân complet întinse pe tot parcursul exercițiului.',
+        caption: 'Protracție și retracție scapulară'
+    },
+    {
+        id: 'inc-2',
+        category: 'incalzire',
+        categoryName: 'Încălzire și mobilitate',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'fara',
+        unilateralType: 'sold',
+        title: 'Deschidere dinamică de șolduri 90/90',
+        sets: 2,
+        workSec: 25,
+        restSec: 10,
+        repsText: '1 serie Șoldul stâng • 1 serie Șoldul drept',
+        description: 'Așezat pe sol cu genunchii îndoiți la 90 de grade, lucrează separat mobilitatea fiecărui șold în etape distincte.',
+        steps: [
+            '1. Așază-te pe podea cu piciorul indicat îndoit la 90° în față și celălalt îndoit la 90° în lateral-spate.',
+            '2. Ridică mai întâi genunchiul din spate spre tavan și presează ușor trunchiul spre piciorul din față.',
+            '3. Menține trunchiul drept și evită să te lași pe spate.'
+        ],
+        cues: 'Pregătește șoldurile pentru prize înalte și lipirea bazinului de perete.',
+        caption: 'Mobilitate activă pe fiecare șold'
+    },
+    {
+        id: 'inc-3',
+        category: 'incalzire',
+        categoryName: 'Încălzire și mobilitate',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'fara',
+        unilateralType: null,
+        title: 'Glisări de tendoane ale degetelor (Tendon glides)',
+        sets: 2,
+        workSec: 30,
+        restSec: 10,
+        repsText: '10 cicluri complete',
+        description: 'Treci lent prin toate pozițiile palmei: degete drepte → cârlig (hook) → half-crimp → pumn închis → palmă deschisă.',
+        steps: [
+            '1. Ridică antebrațele în față cu degetele complet întinse și depărtate.',
+            '2. Îndoaie doar primele două articulații ale degetelor (poziția cârlig / half-crimp) și strânge 2 secunde.',
+            '3. Închide pumnul complet, apoi deschide larg palma și repetă fluid.'
+        ],
+        cues: 'Încălzește progresiv tendoanele flexoare înainte de orice priză.',
+        caption: 'Pregătire tendoane degete'
+    },
+    {
+        id: 'inc-4',
+        category: 'incalzire',
+        categoryName: 'Încălzire și mobilitate',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'benzi',
+        unilateralType: null,
+        title: 'Deschideri de umeri cu bandă elastică (Band pull-aparts)',
+        sets: 2,
+        workSec: 30,
+        restSec: 10,
+        repsText: '15 repetări controlate',
+        description: 'Cu brațele întinse la nivelul pieptului, trage banda elastică spre exterior până atinge sternul.',
+        steps: [
+            '1. Apucă banda elastică la lățimea umerilor, cu brațele întinse drept în fața pieptului.',
+            '2. Trage brațele în lateral până când banda atinge pieptul, strângând omoplații.',
+            '3. Revino lent la poziția inițială în 2 secunde, fără a lăsa banda să smucească.'
+        ],
+        cues: 'Umerii rămân coborâți, departe de urechi.',
+        caption: 'Activare spate superior'
+    },
+
+    // --- BLOC 2: FORȚĂ DEGETE ȘI ANTEBRAȚE ---
+    {
+        id: 'deg-1',
+        category: 'degete',
+        categoryName: 'Degete și antebrațe',
+        levels: ['incepator', 'intermediar'],
+        equipment: 'fara',
+        unilateralType: 'mana',
+        title: 'Pinch izometric pe carte groasă (Unilateral)',
+        sets: 4,
+        workSec: 20,
+        restSec: 10,
+        repsText: '2 serii Mâna stângă • 2 serii Mâna dreaptă',
+        description: 'Prinde o carte groasă (4–6 cm) între degetul mare și celelalte patru degete și ridică-o câțiva centimetri de la sol pe etape separate pentru fiecare mână.',
+        steps: [
+            '1. Apucă cotorul unei cărți groase între buricul degetului mare și cele 4 degete întinse ale mâinii indicate.',
+            '2. Ridică greutatea 5 cm de la sol, cu umărul tras înapoi și brațul lângă corp.',
+            '3. Menține strângerea fermă pe toată durata seriei fără să lași cartea să alunece.'
+        ],
+        cues: 'Ține degetele drepte (wide pinch), fără a le îndoi în gheară.',
+        caption: 'Forță de prindere în pensă pe fiecare mână'
+    },
+    {
+        id: 'deg-2',
+        category: 'degete',
+        categoryName: 'Degete și antebrațe',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'fara',
+        unilateralType: null,
+        title: 'Ridicări din degete la margine de masă (No-hang pulls)',
+        sets: 3,
+        workSec: 25,
+        restSec: 10,
+        repsText: '25 sec izometrie controlată',
+        description: 'Așază buricele degetelor în poziție half-crimp pe marginea unei mese solide și descarcă treptat greutatea din picioare.',
+        steps: [
+            '1. Așază ultimele falange ale celor 4 degete pe marginea unei mese solide (degetul mare rămâne relaxat lateral).',
+            '2. Îndoaie ușor genunchii și lasă 40–60% din greutatea corpului în degete, cu spatele drept.',
+            '3. Menține poziția fixă fără să aluneci; dacă simți disconfort la tendoane, sprijină mai mult în picioare.'
+        ],
+        cues: 'Păstrează unghiul de 90° la articulația mijlocie a degetelor.',
+        caption: 'Încărcare progresivă half-crimp'
+    },
+    {
+        id: 'deg-minge-1',
+        category: 'degete',
+        categoryName: 'Degete și antebrațe',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'minge',
+        unilateralType: 'mana',
+        title: 'Strângeri izometrice pe mingea elastică (Crush grip)',
+        sets: 4,
+        workSec: 25,
+        restSec: 10,
+        repsText: '2 serii Mâna stângă • 2 serii Mâna dreaptă',
+        description: 'Strânge mingea elastică cu toate cele 4 degete și podul palmei la intensitate mare, în serii separate pentru mâna stângă și mâna dreaptă.',
+        steps: [
+            '1. Așază mingea elastică în centrul palmei indicate și înfășoară toate degetele în jurul ei.',
+            '2. Strânge mingea cât de tare poți timp de 2 secunde, apoi relaxează 1 secundă.',
+            '3. Continuă ritmic până la finalul seriei pe aceeași mână.'
+        ],
+        cues: 'Concentrează-te să apeși puternic inclusiv cu inelarul și degetul mic.',
+        caption: 'Forță de strângere în palmă (Unilateral)'
+    },
+    {
+        id: 'deg-minge-2',
+        category: 'degete',
+        categoryName: 'Degete și antebrațe',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'minge',
+        unilateralType: 'mana',
+        title: 'Pinch individual pe minge (Deget mare + fiecare deget)',
+        sets: 4,
+        workSec: 25,
+        restSec: 10,
+        repsText: '2 serii Mâna stângă • 2 serii Mâna dreaptă',
+        description: 'Prinde mingea elastică doar între buricul degetului mare și arătător, apoi mijlociu, inelar și degetul mic, pe etape distincte stânga/dreapta.',
+        steps: [
+            '1. Cu mâna indicată, prinde mingea doar între buricul degetului mare și arătător și presează 3 secunde.',
+            '2. Mută presiunea pe degetul mijlociu (3 secunde), apoi pe inelar (3 secunde) și pe degetul mic (3 secunde).',
+            '3. Repetă ciclul de degete până la semnalul de pauză.'
+        ],
+        cues: 'Întărește musculatura fină folosită pe prizele mici tip pinch și reglete.',
+        caption: 'Forță de pensă pe fiecare deget'
+    },
+    {
+        id: 'deg-gantera-1',
+        category: 'degete',
+        categoryName: 'Degete și antebrațe',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'gantere',
+        unilateralType: 'brat',
+        title: 'Flexii și extensii ale încheieturii cu gantera de 2 kg',
+        sets: 4,
+        workSec: 25,
+        restSec: 10,
+        repsText: '2 serii Brațul stâng • 2 serii Brațul drept',
+        description: 'Sprijină antebrațul pe coapsă sau pe o masă și ridică controlat gantera de 2 kg din încheietură, separat pentru fiecare braț.',
+        steps: [
+            '1. Așază antebrațul indicat pe coapsă cu palma orientată în sus și încheietura liberă peste genunchi.',
+            '2. Coboară gantera de 2 kg spre vârful degetelor, apoi strânge palma și ridică încheietura cât mai sus.',
+            '3. La jumătatea seriei, întoarce palma în jos și execută extensii lente ale încheieturii.'
+        ],
+        cues: 'Mișcare lentă (2 secunde urcare, 3 secunde coborâre), fără a ridica antebrațul.',
+        caption: 'Forță antebraț pe fiecare braț'
+    },
+
+    // --- BLOC 3: FORȚĂ DE TRACȚIUNE ȘI BLOCAJE ---
+    {
+        id: 'trac-2',
+        category: 'tractiune',
+        categoryName: 'Tracțiune și blocaje',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'fara',
+        unilateralType: null,
+        title: 'Ramat inversat sub masă solidă (Inverted rows)',
+        sets: 3,
+        workSec: 30,
+        restSec: 10,
+        repsText: '10–12 repetări',
+        description: 'Întins sub o masă stabilă, prinde marginea blatului și trage pieptul spre masă menținând corpul drept ca o scândură.',
+        steps: [
+            '1. Așază-te sub o masă solidă și apucă marginea blatului cu palmele la lățimea umerilor.',
+            '2. Încordează abdomenul și fesierii astfel încât corpul să formeze o linie dreaptă de la călcâie la umeri.',
+            '3. Trage pieptul până atinge marginea mesei, menține 1 secundă sus și coboară controlat.'
+        ],
+        cues: 'Pentru nivel avansat, întinde picioarele complet sau execută cu un singur braț.',
+        caption: 'Tracțiune orizontală pentru spate'
+    },
+    {
+        id: 'trac-benzi-1',
+        category: 'tractiune',
+        categoryName: 'Tracțiune și blocaje',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'benzi',
+        unilateralType: null,
+        title: 'Tracțiuni la piept cu banda ancorată sus (Lat pulldowns)',
+        sets: 3,
+        workSec: 35,
+        restSec: 10,
+        repsText: '12–15 repetări + blocaj 2s',
+        description: 'Prinde banda elastică de partea superioară a unei uși închise, așază-te în genunchi și trage coatele spre trunchi.',
+        steps: [
+            '1. Fixează banda elastică sus (de tocul/partea superioară a ușii închise) și așază-te în genunchi la 1 metru distanță.',
+            '2. Pornește mișcarea coborând umerii, apoi trage coatele spre coaste până mâinile ajung lângă piept.',
+            '3. Menține blocajul (lock-off) timp de 2 secunde jos, apoi revino lent sus.'
+        ],
+        cues: 'Simulează tracțiunea verticală de la perete și întărește marele dorsal.',
+        caption: 'Tracțiune verticală cu bandă elastică'
+    },
+    {
+        id: 'trac-gantera-1',
+        category: 'tractiune',
+        categoryName: 'Tracțiune și blocaje',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'gantere',
+        unilateralType: 'brat',
+        title: 'Ramat unilateral aplecat cu pauză izometrică (Ganteră 2 kg)',
+        sets: 4,
+        workSec: 25,
+        restSec: 10,
+        repsText: '2 serii Brațul stâng • 2 serii Brațul drept',
+        description: 'Sprijină mâna liberă pe genunchi sau scaun și trage gantera de 2 kg cu brațul activ spre șold, menținând contracția 3 secunde sus.',
+        steps: [
+            '1. Apleacă trunchiul la 45° sprijinind mâna liberă pe coapsă, cu spatele perfect drept.',
+            '2. Cu brațul indicat, trage cotul pe lângă corp spre șold apropiind puternic omoplatul.',
+            '3. Menține poziția de vârf 3 secunde la fiecare repetare, apoi coboară lent în 3 secunde.'
+        ],
+        cues: 'Lucrul unilateral corectează asimetriile dintre brațul stâng și cel drept.',
+        caption: 'Activare marele dorsal pe fiecare braț'
+    },
+
+    // --- BLOC 4: PICIOARE, ȘOLDURI ȘI ÎMPINGERE SPECIFICĂ ---
+    {
+        id: 'pic-1',
+        category: 'picioare',
+        categoryName: 'Picioare, șolduri și împingere',
+        levels: ['incepator', 'intermediar'],
+        equipment: 'fara',
+        unilateralType: 'picior',
+        title: 'Urcări înalte pe scaun sau treaptă (High-step step-ups)',
+        sets: 4,
+        workSec: 25,
+        restSec: 10,
+        repsText: '2 serii Piciorul stâng • 2 serii Piciorul drept',
+        description: 'Așază piciorul indicat sus pe un scaun solid și ridică-te controlat fără să îți iei avânt din piciorul de jos.',
+        steps: [
+            '1. Așază talpa piciorului indicat sus pe un scaun solid sau pe o treaptă înaltă.',
+            '2. Apropie bazinul de scaun și împinge exclusiv în piciorul de sus pentru a te ridica drept.',
+            '3. Coboară lent în 3 secunde atingând ușor podeaua cu vârful celuilalt picior, fără să te împingi de jos.'
+        ],
+        cues: 'Simulează exact pașii înalți (high-steps) și mișcările de tip mantle.',
+        caption: 'Forță de împingere pe fiecare picior'
+    },
+    {
+        id: 'pic-2',
+        category: 'picioare',
+        categoryName: 'Picioare, șolduri și împingere',
+        levels: ['intermediar', 'avansat'],
+        equipment: 'fara',
+        unilateralType: 'picior',
+        title: 'Genuflexiuni pe un picior asistate (Pistol squats)',
+        sets: 4,
+        workSec: 25,
+        restSec: 10,
+        repsText: '2 serii Piciorul stâng • 2 serii Piciorul drept',
+        description: 'Coboară controlat pe piciorul indicat până când șoldul ajunge sub nivelul genunchiului, apoi ridică-te menținând echilibrul.',
+        steps: [
+            '1. Stai pe piciorul indicat (poți atinge ușor tocul ușii cu două degete doar pentru echilibru).',
+            '2. Întinde celălalt picior în față și coboară lent bazinul până aproape de călcâiul piciorului de sprijin.',
+            '3. Împinge puternic în toată talpa și revino sus menținând genunchiul stabil.'
+        ],
+        cues: 'Ține călcâiul lipit de podea pe toată durata coborârii.',
+        caption: 'Forță unilaterală maximă pe fiecare picior'
+    },
+    {
+        id: 'pic-3',
+        category: 'picioare',
+        categoryName: 'Picioare, șolduri și împingere',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'fara',
+        unilateralType: 'picior',
+        title: 'Podul gluteal pe un picior (Simulare Heel-Hook)',
+        sets: 4,
+        workSec: 25,
+        restSec: 10,
+        repsText: '2 serii Piciorul stâng • 2 serii Piciorul drept',
+        description: 'Întins pe spate, sprijină călcâiul piciorului indicat pe o treaptă sau scaun jos și ridică bazinul trăgând activ din ischiogambieri.',
+        steps: [
+            '1. Întinde-te pe spate și sprijină doar călcâiul piciorului indicat pe marginea unui scaun sau canapele (genunchiul ușor îndoit).',
+            '2. Ridică celălalt picior spre tavan și trage cu călcâiul de sprijin în scaun pentru a ridica bazinul sus.',
+            '3. Menține 2 secunde sus simțind contracția în partea din spate a coapsei, apoi coboară lent.'
+        ],
+        cues: 'Antrenează exact lanțul muscular folosit la heel-hook pe muchii și surplombe.',
+        caption: 'Activare heel-hook pe fiecare picior'
+    },
+    {
+        id: 'pic-4',
+        category: 'picioare',
+        categoryName: 'Picioare, șolduri și împingere',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'fara',
+        unilateralType: 'picior',
+        title: 'Ridicări pe vârfuri pe un picior (Edging pe prize mici)',
+        sets: 4,
+        workSec: 20,
+        restSec: 10,
+        repsText: '2 serii Piciorul stâng • 2 serii Piciorul drept',
+        description: 'Cu vârful piciorului indicat sprijinit pe o carte groasă sau prag, ridică-te cât mai sus pe vârf și coboară lent.',
+        steps: [
+            '1. Așază doar zona degetului mare și pernița tălpii piciorului indicat pe marginea unei cărți groase sau a unui prag.',
+            '2. Ridică călcâiul cât mai sus posibil timp de 2 secunde.',
+            '3. Coboară călcâiul sub nivelul cărții timp de 3 secunde pentru a întinde și întări tendonul lui Ahile.'
+        ],
+        cues: 'Oferă stabilitate maximă pe prizele minuscule de picior (micro-edges).',
+        caption: 'Stabilitate gleznă pe fiecare picior'
+    },
+
+    // --- BLOC 5: CORE ȘI TENSIUNE CORPORALĂ ---
+    {
+        id: 'core-1',
+        category: 'core',
+        categoryName: 'Core și tensiune corporală',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'fara',
+        unilateralType: null,
+        title: 'Poziția barcă (Hollow body hold)',
+        sets: 3,
+        workSec: 30,
+        restSec: 10,
+        repsText: '30 sec menținere',
+        description: 'Întins pe spate, lipește zona lombară de podea, ridică umerii și picioarele întinse la 15–20 cm de sol.',
+        steps: [
+            '1. Întinde-te pe spate și presează ferm zona lombară în podea (fără niciun spațiu sub spate).',
+            '2. Ridică omoplații de pe sol cu brațele întinse lângă urechi sau pe lângă corp.',
+            '3. Ridică picioarele întinse și lipite la 20 cm de podea și respiră scurt și controlat.'
+        ],
+        cues: 'Dacă zona lombară se ridică de pe sol, îndoaie ușor genunchii.',
+        caption: 'Tensiune anterioară completă'
+    },
+    {
+        id: 'core-2',
+        category: 'core',
+        categoryName: 'Core și tensiune corporală',
+        levels: ['incepator', 'intermediar'],
+        equipment: 'fara',
+        unilateralType: null,
+        title: 'Planșă dinamică cu atingerea umerilor (Plank shoulder taps)',
+        sets: 3,
+        workSec: 30,
+        restSec: 10,
+        repsText: '16 atingeri alternate',
+        description: 'Din poziția de flotare cu picioarele depărtate, atinge lent umărul opus cu câte o mână fără să rotești bazinul.',
+        steps: [
+            '1. Intră în poziția de planșă înaltă pe palme, cu picioarele depărtate la lățimea umerilor.',
+            '2. Ridică mâna dreaptă și atinge lent umărul stâng fără a balansa șoldurile în lateral.',
+            '3. Așază palma jos și repetă cu mâna stângă spre umărul drept.'
+        ],
+        cues: 'Simulează menținerea picioarelor pe prize când eliberezi o mână pentru a muta.',
+        caption: 'Stabilitate anti-rotație'
+    },
+    {
+        id: 'core-4',
+        category: 'core',
+        categoryName: 'Core și tensiune corporală',
+        levels: ['avansat'],
+        equipment: 'fara',
+        unilateralType: null,
+        title: 'L-sit pe sol (Compresie abdominală)',
+        sets: 3,
+        workSec: 20,
+        restSec: 10,
+        repsText: '20 sec izometrie',
+        description: 'Așezat pe sol cu palmele lângă șolduri, împinge în brațe și ridică întregul corp și picioarele întinse paralel cu podeaua.',
+        steps: [
+            '1. Așază-te pe sol cu picioarele întinse în față și palmele sprijinite pe podea lângă coapse.',
+            '2. Împinge puternic umerii în jos și ridică bazinul și călcâiele de pe sol.',
+            '3. Menține picioarele drepte și lipite, formând un unghi de 90° între trunchi și picioare.'
+        ],
+        cues: 'Dacă este prea intens, ridică pe rând câte un singur picior întins.',
+        caption: 'Forță de compresie și umeri'
+    },
+
+    // --- BLOC 6: ANTAGONIȘTI ȘI PREVENȚIE ---
+    {
+        id: 'ant-1',
+        category: 'antagonisti',
+        categoryName: 'Antagoniști și prevenție',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'fara',
+        unilateralType: null,
+        title: 'Flotări cu împingere scapulară (Push-up plus)',
+        sets: 3,
+        workSec: 30,
+        restSec: 10,
+        repsText: '10–14 repetări',
+        description: 'Execută o flotare completă, iar la finalul ridicării împinge suplimentar în palme pentru a rotunji ușor partea superioară a spatelui.',
+        steps: [
+            '1. Coboară pieptul controlat până aproape de podea cu coatele la 45° față de trunchi.',
+            '2. Împinge înapoi până întinzi complet coatele.',
+            '3. Din poziția de sus, mai împinge încă 3 cm din omoplați spre tavan (protracție).'
+        ],
+        cues: 'Previne dezechilibrele musculare cauzate de tracțiunile frecvente.',
+        caption: 'Echilibru împingere-tracțiune'
+    },
+    {
+        id: 'ant-2',
+        category: 'antagonisti',
+        categoryName: 'Antagoniști și prevenție',
+        levels: ['intermediar', 'avansat'],
+        equipment: 'fara',
+        unilateralType: null,
+        title: 'Flotări în V inversat pentru umeri (Pike push-ups)',
+        sets: 3,
+        workSec: 30,
+        restSec: 10,
+        repsText: '8–10 repetări',
+        description: 'Cu bazinul ridicat în formă de V inversat, coboară creștetul capului spre sol în fața palmelor și împinge înapoi.',
+        steps: [
+            '1. Pornește din planșă și ridică bazinul sus formând litera V inversată.',
+            '2. Îndoaie coatele și coboară creștetul capului spre un punct aflat cu 15 cm în fața palmelor.',
+            '3. Împinge puternic în umeri pentru a reveni în poziția inițială.'
+        ],
+        cues: 'Întărește deltoizii pentru prize de împingere (mantles și press-uri).',
+        caption: 'Forță și stabilitate umeri'
+    },
+    {
+        id: 'ant-3',
+        category: 'antagonisti',
+        categoryName: 'Antagoniști și prevenție',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'fara',
+        unilateralType: 'mana',
+        title: 'Extensii ale degetelor cu elastic (Finger extensors)',
+        sets: 4,
+        workSec: 20,
+        restSec: 10,
+        repsText: '2 serii Mâna stângă • 2 serii Mâna dreaptă',
+        description: 'Pune un elastic gros de birou în jurul vârfurilor degetelor și deschide palma complet contra rezistenței, pe fiecare mână separat.',
+        steps: [
+            '1. Așază un elastic de birou în jurul unghiilor celor 5 degete ale mâinii indicate.',
+            '2. Deschide palma cât mai larg posibil întinzând elasticul la maximum.',
+            '3. Revino controlat și repetă ritmic până la finalul seriei.'
+        ],
+        cues: 'Cel mai important exercițiu pentru prevenirea durerilor de cot.',
+        caption: 'Prevenție cot și antebraț pe fiecare mână'
+    },
+    {
+        id: 'ant-4',
+        category: 'antagonisti',
+        categoryName: 'Antagoniști și prevenție',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'benzi',
+        unilateralType: 'brat',
+        title: 'Rotații externe ale umerilor cu bandă elastică',
+        sets: 4,
+        workSec: 20,
+        restSec: 10,
+        repsText: '2 serii Brațul stâng • 2 serii Brațul drept',
+        description: 'Cu cotul brațului activ lipit de trunchi la 90 de grade, rotește antebrațul spre exterior tensionând banda elastică.',
+        steps: [
+            '1. Fixează un capăt al benzii cu mâna de sprijin și apucă celălalt capăt cu brațul indicat (cotul lipit de coaste la 90°).',
+            '2. Menținând cotul lipit de corp, rotește antebrațul spre exterior tensionând banda.',
+            '3. Revino lent în 2 secunde la poziția de start.'
+        ],
+        cues: 'Protejează coafa rotatorilor în prizele laterale și gaston.',
+        caption: 'Protecție coafa rotatorilor pe fiecare braț'
+    },
+    {
+        id: 'ant-gantera-1',
+        category: 'antagonisti',
+        categoryName: 'Antagoniști și prevenție',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'gantere',
+        unilateralType: null,
+        title: 'Cuban press pentru coafa rotatorilor (Gantere 2 kg)',
+        sets: 2,
+        workSec: 35,
+        restSec: 10,
+        repsText: '10 repetări lente',
+        description: 'Ridică coatele la nivelul umerilor (90°), rotește antebrațele în sus până ajung verticale și împinge ganterele deasupra capului.',
+        steps: [
+            '1. Cu ganterele de 2 kg în mâini, ridică coatele lateral la nivelul umerilor (brațele la 90°).',
+            '2. Rotește antebrațele în sus până când ganterele ajung lângă cap, apoi împinge-le deasupra capului.',
+            '3. Coboară inversând exact cei 3 pași în ritm lent.'
+        ],
+        cues: 'Greutatea de 2 kg este ideală pentru stabilizarea profundă a umărului.',
+        caption: 'Stabilizare completă umăr'
+    },
+    {
+        id: 'ant-gantera-2',
+        category: 'antagonisti',
+        categoryName: 'Antagoniști și prevenție',
+        levels: ['incepator', 'intermediar', 'avansat'],
+        equipment: 'gantere',
+        unilateralType: null,
+        title: 'Ridicări laterale lente (Gantere 2 kg)',
+        sets: 2,
+        workSec: 30,
+        restSec: 10,
+        repsText: '12 repetări fără balans',
+        description: 'Cu brațele aproape întinse, ridică ganterele de 2 kg lateral până la nivelul umerilor și coboară lent.',
+        steps: [
+            '1. Stai drept cu ganterele de 2 kg pe lângă corp și umerii coborâți.',
+            '2. Ridică brațele în lateral până la orizontală, menține 2 secunde sus.',
+            '3. Coboară ganterele foarte lent timp de 3 secunde.'
+        ],
+        cues: 'Evită orice balans al trunchiului.',
+        caption: 'Rezistență și prevenție deltoizi'
+    }
+];
+
+// ==========================================
+// 2. STARE ȘI CONSTANTE
+// ==========================================
+const STORAGE_HISTORY = 'climbing_home_workouts_v1';
+const STORAGE_SETTINGS = 'climbing_home_settings_v1';
+
+const state = {
+    tab: 'generator',
+    level: 'incepator',
+    equipment: ['fara', 'benzi', 'gantere', 'minge'],
+    duration: 20,
+    currentSession: [],
+    completedIds: new Set(),
+    libraryFilter: 'toate',
+    techFilter: 'toate',
+    history: [],
+    live: {
+        isOpen: false,
+        isSinglePractice: false,
+        practiceList: [],
+        exIndex: 0,
+        currentSet: 1,
+        phase: 'work',
+        timeLeft: 30,
+        totalPhaseTime: 30,
+        phaseEndsAt: 0,
+        isRunning: false,
+        intervalId: null,
+        audioEnabled: true
+    }
+};
+
+const LEVEL_LABELS = {
+    incepator: 'Începător (V0–V2)',
+    intermediar: 'Intermediar (V3–V5)',
+    avansat: 'Avansat (V6+)'
+};
+const LEVEL_SHORT = { incepator: 'Începător', intermediar: 'Intermediar', avansat: 'Avansat' };
+
+const BLOCK_ORDER = [
+    { id: 'incalzire', title: 'Încălzire și mobilitate' },
+    { id: 'degete', title: 'Degete și antebrațe' },
+    { id: 'tractiune', title: 'Tracțiune și blocaje' },
+    { id: 'picioare', title: 'Picioare, șolduri și împingere' },
+    { id: 'core', title: 'Core și tensiune corporală' },
+    { id: 'antagonisti', title: 'Antagoniști și prevenție' }
+];
+
+const SESSION_TITLES = {
+    incepator: 'Fundament: mobilitate, prize, picioare, core și echilibru',
+    intermediar: 'Forță și control: reglete, blocaje, high-steps și tensiune',
+    avansat: 'Performanță: putere unilaterală, rezistență pe regletă și compresie'
+};
+
+// Ilustrația potrivită pentru fiecare exercițiu (implicit după categorie)
+const ART_BY_CATEGORY = { incalzire: 'hip', degete: 'pinch', tractiune: 'pull', picioare: 'squat', core: 'core', antagonisti: 'push' };
+const ART_OVERRIDE = { 'inc-1': 'push', 'inc-3': 'pinch', 'inc-4': 'pull', 'ant-3': 'pinch' };
+
+const $ = (id) => document.getElementById(id);
+
+function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+}
+
+function shuffleArray(arr) {
+    const copy = [...arr];
+    for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+}
+
+function getEquipmentBadge(eq) {
+    return ({ fara: 'Fără echipament', benzi: 'Bandă elastică', gantere: 'Gantere 2 kg', minge: 'Minge elastică' })[eq] || 'Acasă';
+}
+
+const SIDE_WORDS = {
+    picior: ['piciorul stâng', 'piciorul drept'],
+    brat: ['brațul stâng', 'brațul drept'],
+    mana: ['mâna stângă', 'mâna dreaptă'],
+    sold: ['șoldul stâng', 'șoldul drept']
+};
+
+// Text de serii corect pentru orice număr de serii (inclusiv exercițiile pe o singură parte)
+function setsLabel(ex) {
+    if (ex.unilateralType) {
+        const per = Math.max(1, Math.floor(ex.sets / 2));
+        return `${ex.sets} serii alternate: ${per} pe stânga, ${per} pe dreapta`;
+    }
+    return `${ex.sets} serii × ${ex.repsText}`;
+}
+
+function getLimbStageInfo(ex, setNumber) {
+    if (!ex || !ex.unilateralType) return null;
+    const isLeft = setNumber % 2 === 1;
+    const words = SIDE_WORDS[ex.unilateralType] || ['partea stângă', 'partea dreaptă'];
+    const word = isLeft ? words[0] : words[1];
+    return {
+        isLeft,
+        badgeText: (isLeft ? 'STÂNGA · ' : 'DREAPTA · ') + word,
+        voiceText: word.charAt(0).toUpperCase() + word.slice(1)
+    };
+}
+
+function getExerciseSVG(ex, isLarge) {
+    const cls = isLarge ? 'w-full h-full' : 'w-full h-full static-art';
+    const main = isLarge ? '#FAF8F5' : '#181A1E';
+    const accent = '#D96B43';
+    const sage = '#5C826B';
+    const prop = '#9A846B';
+    const art = ART_OVERRIDE[ex.id] || ART_BY_CATEGORY[ex.category] || 'push';
+    const open = `<svg class="${cls}" viewBox="0 0 160 120" fill="none" aria-hidden="true">`;
+    const shapes = {
+        hip: `<line x1="15" y1="102" x2="145" y2="102" stroke="${prop}" stroke-width="3" stroke-linecap="round"/>
+            <g class="svg-anim-hip"><circle cx="80" cy="34" r="10" stroke="${main}" stroke-width="3.5"/>
+            <line x1="80" y1="44" x2="80" y2="78" stroke="${main}" stroke-width="4" stroke-linecap="round"/>
+            <path d="M56 56 L80 50 L104 56" stroke="${accent}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M80 78 L58 98 L45 98" stroke="${main}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M80 78 L102 98 L115 98" stroke="${main}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>`,
+        pinch: `<rect x="20" y="26" width="120" height="8" rx="4" fill="${prop}"/>
+            <g class="svg-anim-pinch"><circle cx="80" cy="48" r="13" fill="${accent}" fill-opacity="0.25" stroke="${accent}" stroke-width="3"/>
+            <path d="M56 34 C56 54, 66 64, 80 64 C94 64, 104 54, 104 34" stroke="${main}" stroke-width="4" stroke-linecap="round"/>
+            <line x1="80" y1="64" x2="80" y2="104" stroke="${main}" stroke-width="4" stroke-linecap="round"/></g>`,
+        pull: `<line x1="25" y1="18" x2="135" y2="18" stroke="${prop}" stroke-width="4" stroke-linecap="round"/>
+            <g class="svg-anim-pull"><circle cx="80" cy="44" r="9" stroke="${main}" stroke-width="3.5"/>
+            <path d="M56 20 L62 46 L80 54 L98 46 L104 20" stroke="${accent}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="80" y1="54" x2="80" y2="86" stroke="${main}" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M80 86 L68 110 M80 86 L92 110" stroke="${main}" stroke-width="4" stroke-linecap="round"/></g>`,
+        squat: `<rect x="20" y="76" width="52" height="28" rx="4" fill="${prop}" fill-opacity="0.3" stroke="${prop}" stroke-width="2.5"/>
+            <line x1="15" y1="104" x2="145" y2="104" stroke="${prop}" stroke-width="3" stroke-linecap="round"/>
+            <g class="svg-anim-squat"><circle cx="76" cy="24" r="9" stroke="${main}" stroke-width="3.5"/>
+            <line x1="76" y1="33" x2="76" y2="62" stroke="${main}" stroke-width="4" stroke-linecap="round"/>
+            <path d="M76 42 L98 48" stroke="${accent}" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M76 62 L52 62 L52 76" stroke="${accent}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M76 62 L92 84 L92 102" stroke="${main}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>`,
+        core: `<line x1="15" y1="98" x2="145" y2="98" stroke="${prop}" stroke-width="3" stroke-linecap="round"/>
+            <g class="svg-anim-core"><circle cx="42" cy="64" r="8.5" stroke="${main}" stroke-width="3.5"/>
+            <path d="M24 52 L52 72 Q82 88 112 74 L136 58" stroke="${main}" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+            <path d="M64 78 Q82 86 102 78" stroke="${accent}" stroke-width="3" stroke-linecap="round"/></g>`,
+        push: `<line x1="15" y1="98" x2="145" y2="98" stroke="${prop}" stroke-width="3" stroke-linecap="round"/>
+            <g class="svg-anim-push"><circle cx="116" cy="54" r="8.5" stroke="${main}" stroke-width="3.5"/>
+            <line x1="34" y1="94" x2="106" y2="62" stroke="${main}" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M100 66 L100 96" stroke="${sage}" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="100" cy="66" r="5" fill="${accent}"/></g>`
+    };
+    return open + shapes[art] + '</svg>';
+}
+
+// ==========================================
+// 3. SALVARE LOCALĂ
+// ==========================================
+function storageGet(key) {
+    try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; }
+}
+function storageSet(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); } catch (e) {}
+}
+
+function loadState() {
+    const hist = storageGet(STORAGE_HISTORY);
+    if (Array.isArray(hist)) state.history = hist;
+    const s = storageGet(STORAGE_SETTINGS);
+    if (s && typeof s === 'object') {
+        if (LEVEL_LABELS[s.level]) state.level = s.level;
+        if ([10, 20, 30].includes(s.duration)) state.duration = s.duration;
+        if (Array.isArray(s.equipment)) {
+            const eq = s.equipment.filter(e => ['fara', 'benzi', 'gantere', 'minge'].includes(e));
+            if (eq.length) state.equipment = eq;
+        }
+        if (typeof s.audioEnabled === 'boolean') state.live.audioEnabled = s.audioEnabled;
+    }
+}
+function saveSettings() {
+    storageSet(STORAGE_SETTINGS, { level: state.level, duration: state.duration, equipment: state.equipment, audioEnabled: state.live.audioEnabled });
+}
+
+// ==========================================
+// 4. SELECȚII ȘI NAVIGARE
+// ==========================================
+function setActive(el, active, onCls, offCls) {
+    onCls.split(' ').forEach(c => el.classList.toggle(c, active));
+    offCls.split(' ').forEach(c => el.classList.toggle(c, !active));
+}
+
+function paintSelectors() {
+    document.querySelectorAll('.level-card').forEach(card => {
+        const on = card.dataset.level === state.level;
+        setActive(card, on, 'border-terracotta-500 bg-terracotta-50', 'border-sand-200 bg-sand-50');
+        card.setAttribute('aria-pressed', on);
+    });
+    document.querySelectorAll('.eq-chip').forEach(chip => {
+        const on = state.equipment.includes(chip.dataset.eq);
+        setActive(chip, on, 'bg-slatestone-900 text-white border-slatestone-900', 'bg-white text-slatestone-700 border-sand-300');
+        chip.setAttribute('aria-pressed', on);
+    });
+    document.querySelectorAll('.dur-btn').forEach(btn => {
+        const on = Number(btn.dataset.dur) === state.duration;
+        setActive(btn, on, 'bg-slatestone-900 text-white border-slatestone-900', 'bg-white text-slatestone-700 border-sand-300');
+        btn.setAttribute('aria-pressed', on);
+    });
+    document.querySelectorAll('.lib-cat-btn').forEach(btn => {
+        setActive(btn, btn.dataset.cat === state.libraryFilter, 'bg-slatestone-900 text-white', 'bg-sand-100 text-slatestone-700');
+    });
+    document.querySelectorAll('.tech-btn').forEach(btn => {
+        setActive(btn, btn.dataset.tech === state.techFilter, 'bg-slatestone-900 text-white', 'bg-sand-100 text-slatestone-700');
+    });
+}
+
+function selectLevel(levelKey) {
+    state.level = levelKey;
+    saveSettings();
+    paintSelectors();
+    generateSession(false);
+}
+
+function toggleEquipment(eqKey) {
+    const idx = state.equipment.indexOf(eqKey);
+    if (idx > -1) {
+        if (state.equipment.length === 1) {
+            showToast('Lasă cel puțin o opțiune de echipament.');
+            return;
+        }
+        state.equipment.splice(idx, 1);
+    } else {
+        state.equipment.push(eqKey);
+    }
+    saveSettings();
+    paintSelectors();
+    generateSession(false);
+}
+
+function selectDuration(minutes) {
+    state.duration = minutes;
+    saveSettings();
+    paintSelectors();
+    generateSession(false);
+}
+
+function switchTab(tabName) {
+    state.tab = tabName;
+    ['generator', 'library', 'technique', 'history'].forEach(v => {
+        $(`view-${v}`).classList.toggle('hidden', v !== tabName);
+    });
+    document.querySelectorAll('.tab-top').forEach(btn => {
+        const on = btn.dataset.tab === tabName;
+        setActive(btn, on, 'bg-white text-slatestone-900 shadow-sm', 'text-slatestone-700');
+        btn.setAttribute('aria-current', on ? 'page' : 'false');
+    });
+    document.querySelectorAll('.tab-bottom').forEach(btn => {
+        const on = btn.dataset.tab === tabName;
+        setActive(btn, on, 'text-terracotta-600', 'text-slatestone-700');
+        btn.setAttribute('aria-current', on ? 'page' : 'false');
+    });
+    window.scrollTo(0, 0);
+}
+
+// ==========================================
+// 5. GENERATOR DE SESIUNI
+// ==========================================
+function generateSession(notify) {
+    state.completedIds.clear();
+
+    const matching = EXERCISES_DB.filter(ex => ex.levels.includes(state.level) && state.equipment.includes(ex.equipment));
+
+    // Toate duratele acoperă cele 6 zone; la 30 min se adaugă câte un exercițiu la degete și tracțiune
+    const blockTargets = state.duration === 30
+        ? { incalzire: 1, degete: 2, tractiune: 2, picioare: 1, core: 1, antagonisti: 1 }
+        : { incalzire: 1, degete: 1, tractiune: 1, picioare: 1, core: 1, antagonisti: 1 };
+
+    const selected = [];
+    BLOCK_ORDER.forEach(block => {
+        const countNeeded = blockTargets[block.id] || 0;
+        let pool = matching.filter(ex => ex.category === block.id);
+        if (pool.length === 0) pool = EXERCISES_DB.filter(ex => ex.category === block.id && ex.levels.includes(state.level) && ex.equipment === 'fara');
+        if (pool.length === 0) pool = EXERCISES_DB.filter(ex => ex.category === block.id && ex.equipment === 'fara');
+
+        shuffleArray(pool).slice(0, countNeeded).forEach(ex => {
+            let sets = ex.sets;
+            if (ex.unilateralType) sets = state.duration === 10 ? 2 : 4;   // număr par: aceeași muncă pe ambele părți
+            else if (state.duration === 10) sets = 2;
+            selected.push({ ...ex, sets, restSec: 10 });
+        });
+    });
+
+    state.currentSession = selected;
+    renderSession();
+    if (notify) showToast('Ai o variantă nouă de program.');
+}
+
+function estimateMinutes(list) {
+    const sec = list.reduce((acc, ex) => acc + ex.sets * ex.workSec + Math.max(0, ex.sets - 1) * ex.restSec, 0);
+    return Math.max(1, Math.round(sec / 60));
+}
+
+function toggleExerciseCheck(exId) {
+    if (state.completedIds.has(exId)) state.completedIds.delete(exId);
+    else state.completedIds.add(exId);
+    renderSession();
+}
+
+function updateChecklistProgress() {
+    const total = state.currentSession.length;
+    const done = state.completedIds.size;
+    $('session-checklist-progress').style.width = `${total ? Math.round(done / total * 100) : 0}%`;
+    $('session-checklist-text').textContent = `${done} / ${total} făcute`;
+}
+
+function stepsDetails(ex, dark) {
+    const items = (ex.steps || []).map(st => `<li>${st}</li>`).join('');
+    return `<details class="group mt-1">
+        <summary class="cursor-pointer select-none text-xs font-semibold ${dark ? 'text-sand-300' : 'text-terracotta-600'} inline-flex items-center gap-1 min-h-[32px]">
+            Cum se execută
+            <svg class="chev w-3.5 h-3.5 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </summary>
+        <ul class="space-y-1 text-xs text-slatestone-700 leading-relaxed pt-1">${items}</ul>
+    </details>`;
+}
+
+function renderSession() {
+    const list = state.currentSession;
+    $('session-summary-meta').textContent = `${LEVEL_LABELS[state.level]} · ~${state.duration} min · ${list.length} exerciții · lucru efectiv ~${estimateMinutes(list)} min`;
+    $('session-title').textContent = SESSION_TITLES[state.level];
+    updateChecklistProgress();
+
+    const container = $('session-blocks-container');
+    const html = [];
+    BLOCK_ORDER.forEach(block => {
+        const blockExercises = list.filter(ex => ex.category === block.id);
+        if (!blockExercises.length) return;
+        const blockNo = BLOCK_ORDER.indexOf(block) + 1;
+        html.push(`<div class="space-y-2.5">
+            <h3 class="text-sm font-bold px-1">${blockNo}. ${block.title}</h3><div class="grid grid-cols-1 md:grid-cols-2 gap-3">`);
+        blockExercises.forEach(ex => {
+            const idx = list.indexOf(ex);
+            const done = state.completedIds.has(ex.id);
+            const uni = ex.unilateralType ? `<span class="text-[11px] font-bold px-2 py-0.5 rounded-md bg-ochre-500/15 text-ochre-600">Stânga / dreapta</span>` : '';
+            html.push(`<article class="bg-white rounded-2xl border p-3.5 sm:p-5 shadow-sm ${done ? 'border-sage-500 bg-sage-50' : 'border-sand-200'}">
+                <div class="flex items-start gap-3">
+                    <div class="w-20 h-16 sm:w-28 sm:h-24 rounded-xl bg-sand-50 border border-sand-200 p-1 shrink-0">${getExerciseSVG(ex, false)}</div>
+                    <div class="min-w-0 flex-1 space-y-1">
+                        <h4 class="text-sm sm:text-base font-bold leading-snug ${done ? 'line-through text-slatestone-700' : ''}">${ex.title}</h4>
+                        <div class="flex flex-wrap items-center gap-1">
+                            <span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-terracotta-50 text-terracotta-700">${getEquipmentBadge(ex.equipment)}</span>
+                            ${uni}
+                        </div>
+                        <p class="text-xs text-slatestone-800 font-medium">${setsLabel(ex)} <span class="text-slatestone-700 font-normal">(${ex.workSec}s lucru / ${ex.restSec}s pauză)</span></p>
+                    </div>
+                </div>
+                <p class="text-xs text-sage-700 font-medium mt-2">Punct cheie: ${ex.cues}</p>
+                ${stepsDetails(ex, false)}
+                <div class="grid grid-cols-2 gap-2 mt-2.5">
+                    <button type="button" onclick="openLiveAtSessionIndex(${idx})" class="min-h-[44px] rounded-xl bg-slatestone-900 text-white text-sm font-semibold">Cronometru →</button>
+                    <button type="button" onclick="toggleExerciseCheck('${ex.id}')" aria-pressed="${done}" class="min-h-[44px] rounded-xl border text-sm font-semibold ${done ? 'bg-sage-600 text-white border-sage-600' : 'bg-white text-slatestone-700 border-sand-300'}">${done ? 'Făcut ✓' : 'Marchează făcut'}</button>
+                </div>
+            </article>`);
+        });
+        html.push('</div></div>');
+    });
+    container.innerHTML = html.join('');
+}
+
+// ==========================================
+// 6. AUDIO, VOCE, VIBRAȚII, ECRAN APRINS
+// ==========================================
+let audioCtx = null;
+let wakeLock = null;
+
+function unlockAudio() {
+    try {
+        if (!audioCtx) {
+            const Ctx = window.AudioContext || window.webkitAudioContext;
+            if (Ctx) audioCtx = new Ctx();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+    } catch (e) {}
+}
+
+// Un ton scurt cu atac și stingere line, ca să nu sune strident
+function tone(freq, start, dur, vol = 0.22) {
+    const t = audioCtx.currentTime + start;
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(freq, t);
+    gain.gain.setValueAtTime(0.0001, t);
+    gain.gain.exponentialRampToValueAtTime(vol, t + 0.012);
+    gain.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    osc.connect(gain).connect(audioCtx.destination);
+    osc.start(t);
+    osc.stop(t + dur + 0.02);
+}
+
+// [frecvență Hz, început s, durată s, volum]
+const SOUNDS = {
+    tick:   [[880, 0, 0.07, 0.12]],                                                   // ultimele 3 secunde
+    work:   [[660, 0, 0.12], [990, 0.13, 0.24]],                                      // start serie: două note urcătoare
+    rest:   [[784, 0, 0.12], [523, 0.13, 0.3]],                                       // pauză: două note coborâtoare
+    done:   [[523, 0, 0.14], [659, 0.14, 0.14], [784, 0.28, 0.34]],                   // exercițiu terminat
+    finish: [[523, 0, 0.16], [659, 0.16, 0.16], [784, 0.32, 0.16], [1047, 0.48, 0.6]] // sesiune terminată
+};
+
+function playSound(name) {
+    if (!state.live.audioEnabled) return;
+    try {
+        unlockAudio();
+        if (!audioCtx) return;
+        SOUNDS[name].forEach(([f, st, d, v]) => tone(f, st, d, v));
+    } catch (e) {}
+}
+
+function vibrate(pattern) {
+    try { if (navigator.vibrate) navigator.vibrate(pattern); } catch (e) {}
+}
+
+function paintAudioButton() {
+    const on = state.live.audioEnabled;
+    $('icon-audio-on').classList.toggle('hidden', !on);
+    $('icon-audio-off').classList.toggle('hidden', on);
+    $('btn-audio-toggle').setAttribute('aria-pressed', on);
+    $('btn-audio-toggle').setAttribute('aria-label', on ? 'Oprește sunetul' : 'Pornește sunetul');
+}
+
+function toggleAudio() {
+    state.live.audioEnabled = !state.live.audioEnabled;
+    saveSettings();
+    paintAudioButton();
+    if (state.live.audioEnabled) {
+        playSound('work');
+    } else {
+        showToast('Sunet oprit. Telefonul vibrează la schimbarea fazelor.');
+    }
+}
+
+async function requestWakeLock() {
+    try {
+        if ('wakeLock' in navigator && !wakeLock) {
+            wakeLock = await navigator.wakeLock.request('screen');
+            wakeLock.addEventListener('release', () => { wakeLock = null; });
+        }
+    } catch (e) { wakeLock = null; }
+}
+function releaseWakeLock() {
+    try { if (wakeLock) wakeLock.release(); } catch (e) {}
+    wakeLock = null;
+}
+
+// ==========================================
+// 7. MOD LIVE (cronometru precis, bazat pe ceas)
+// ==========================================
+function liveList() {
+    return state.live.practiceList.length ? state.live.practiceList : state.currentSession;
+}
+function liveEx() {
+    return liveList()[state.live.exIndex];
+}
+
+function openLiveMode() {
+    if (!state.currentSession.length) return;
+    openLiveAtSessionIndex(0);
+}
+
+function openLiveAtSessionIndex(idx) {
+    if (!state.currentSession.length) return;
+    state.live.isSinglePractice = false;
+    state.live.practiceList = state.currentSession;
+    showLiveModal();
+    openLiveAtExercise(idx >= 0 ? idx : 0);
+}
+
+function openLiveSingleExercise(exId) {
+    const found = EXERCISES_DB.find(item => item.id === exId);
+    if (!found) return;
+    state.live.isSinglePractice = true;
+    state.live.practiceList = [{ ...found, sets: found.unilateralType ? Math.max(2, found.sets - (found.sets % 2)) : found.sets }];
+    showLiveModal();
+    openLiveAtExercise(0);
+}
+
+function showLiveModal() {
+    if (state.live.isOpen) return;
+    state.live.isOpen = true;
+    const modal = $('live-modal');
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    document.body.classList.add('overflow-hidden');
+    paintAudioButton();
+    requestWakeLock();
+    // Butonul „Înapoi” de pe Android închide modul live în loc să părăsească aplicația
+    try { history.pushState({ live: true }, ''); } catch (e) {}
+}
+
+function openLiveAtExercise(index) {
+    const list = liveList();
+    if (!list[index]) index = 0;
+    stopTimerInterval();
+    state.live.exIndex = index;
+    state.live.currentSet = 1;
+    state.live.phase = 'work';
+    state.live.isRunning = false;
+    state.live.timeLeft = list[index].workSec;
+    state.live.totalPhaseTime = list[index].workSec;
+    updateLiveUI();
+}
+
+function closeLiveMode(fromPopState) {
+    if (!state.live.isOpen) return;
+    stopTimerInterval();
+    releaseWakeLock();
+    state.live.isOpen = false;
+    state.live.isRunning = false;
+    state.live.isSinglePractice = false;
+    state.live.practiceList = state.currentSession;
+    const modal = $('live-modal');
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+    document.body.classList.remove('overflow-hidden');
+    renderSession();
+    if (!fromPopState) {
+        try { if (history.state && history.state.live) history.back(); } catch (e) {}
+    }
+}
+
+function formatSeconds(sec) {
+    const s = Math.max(0, sec);
+    return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+}
+
+function updateLiveUI() {
+    const list = liveList();
+    const idx = state.live.exIndex;
+    const ex = list[idx];
+    if (!ex) return;
+    const single = state.live.isSinglePractice;
+
+    $('live-step-counter').textContent = single ? 'Exercițiu individual' : `Exercițiul ${idx + 1} din ${list.length}`;
+    const pct = single
+        ? Math.round((state.live.currentSet - 1) / ex.sets * 100)
+        : Math.round(idx / list.length * 100);
+    $('live-global-progress').style.width = `${pct}%`;
+
+    $('live-block-badge').textContent = `${ex.categoryName} · ${getEquipmentBadge(ex.equipment)}`;
+    $('live-ex-title').textContent = ex.title;
+
+    const limb = getLimbStageInfo(ex, state.live.currentSet);
+    const limbEl = $('live-limb-badge');
+    if (limb) {
+        limbEl.textContent = limb.badgeText;
+        limbEl.className = 'text-xs font-bold px-3 py-1 rounded-full ' + (limb.isLeft ? 'bg-ochre-500 text-slatestone-950' : 'bg-terracotta-500 text-white');
+    } else {
+        limbEl.className = 'hidden';
+    }
+    $('live-set-indicator').textContent = limb
+        ? `Seria ${state.live.currentSet} din ${ex.sets}`
+        : `Seria ${state.live.currentSet} din ${ex.sets} · ${ex.repsText}`;
+
+    const steps = ex.steps && ex.steps.length ? ex.steps : [ex.description];
+    $('live-ex-steps').innerHTML = steps.map(st => `<p>${st}</p>`).join('');
+    $('live-ex-cue').textContent = `Punct cheie: ${ex.cues}`;
+
+    const graphic = $('live-ex-graphic');
+    if (graphic.dataset.exId !== ex.id) {
+        graphic.innerHTML = getExerciseSVG(ex, true);
+        graphic.dataset.exId = ex.id;
+    }
+    graphic.classList.toggle('anim-paused', state.live.phase === 'rest' || !state.live.isRunning);
+    $('live-graphic-caption').textContent = ex.caption || '';
+
+    paintTimer();
+
+    $('btn-live-prev').disabled = idx === 0;
+    $('btn-live-prev').classList.toggle('invisible', single);
+    $('btn-live-next-text').textContent = single
+        ? 'Încheie exercițiul'
+        : (idx === list.length - 1 ? 'Finalizează sesiunea' : 'Gata, următorul');
+}
+
+function paintTimer() {
+    const work = state.live.phase === 'work';
+    const label = $('live-phase-label');
+    label.textContent = work ? 'Execuție' : 'Pauză';
+    label.className = 'text-xs font-bold uppercase tracking-widest ' + (work ? 'text-sage-500' : 'text-ochre-500');
+    $('live-timer-display').textContent = formatSeconds(state.live.timeLeft);
+    const bar = $('live-timer-bar');
+    bar.className = 'h-full ' + (work ? 'bg-sage-500' : 'bg-ochre-500');
+    bar.style.width = `${state.live.totalPhaseTime ? Math.round(state.live.timeLeft / state.live.totalPhaseTime * 100) : 0}%`;
+    const btn = $('btn-timer-toggle');
+    $('timer-toggle-text').textContent = state.live.isRunning ? 'Pauză' : 'Pornește';
+    setActive(btn, state.live.isRunning, 'bg-slatestone-700', 'bg-terracotta-500');
+}
+
+function stopTimerInterval() {
+    if (state.live.intervalId) {
+        clearInterval(state.live.intervalId);
+        state.live.intervalId = null;
+    }
+}
+
+function startTicking() {
+    stopTimerInterval();
+    state.live.phaseEndsAt = Date.now() + state.live.timeLeft * 1000;
+    state.live.intervalId = setInterval(tick, 200);
+}
+
+function tick() {
+    if (!state.live.isRunning) return;
+    const remaining = Math.ceil((state.live.phaseEndsAt - Date.now()) / 1000);
+    if (remaining === state.live.timeLeft) return;
+
+    // Dacă telefonul a stat blocat mai mult decât faza, nu mai anunțăm secundele pierdute
+    const skipped = state.live.timeLeft - remaining > 2;
+    state.live.timeLeft = Math.max(0, remaining);
+
+    if (state.live.timeLeft <= 0) {
+        advancePhaseOrSet();
+        return;
+    }
+    if (!skipped && state.live.timeLeft <= 3) playSound('tick');
+    updateLiveUI();
+}
+
+function toggleTimer() {
+    const ex = liveEx();
+    if (!ex) return;
+    if (state.live.isRunning) {
+        state.live.timeLeft = Math.max(1, Math.ceil((state.live.phaseEndsAt - Date.now()) / 1000));
+        stopTimerInterval();
+        state.live.isRunning = false;
+        updateLiveUI();
+        return;
+    }
+    unlockAudio();
+    requestWakeLock();
+    state.live.isRunning = true;
+    playSound(state.live.phase === 'work' ? 'work' : 'rest');
+    startTicking();
+    updateLiveUI();
+}
+
+function resetCurrentTimer() {
+    stopTimerInterval();
+    state.live.isRunning = false;
+    const ex = liveEx();
+    if (!ex) return;
+    state.live.timeLeft = state.live.phase === 'work' ? ex.workSec : ex.restSec;
+    state.live.totalPhaseTime = state.live.timeLeft;
+    updateLiveUI();
+}
+
+function advancePhaseOrSet() {
+    const ex = liveEx();
+    if (!ex) return;
+    if (state.live.phase === 'work') {
+        if (state.live.currentSet < ex.sets) {
+            state.live.phase = 'rest';
+            state.live.timeLeft = ex.restSec;
+            state.live.totalPhaseTime = ex.restSec;
+            playSound('rest');
+            vibrate(300);
+            startTicking();
+            updateLiveUI();
+        } else {
+            stopTimerInterval();
+            state.live.isRunning = false;
+            finishCurrentExercise(true);
+        }
+    } else {
+        state.live.currentSet += 1;
+        state.live.phase = 'work';
+        state.live.timeLeft = ex.workSec;
+        state.live.totalPhaseTime = ex.workSec;
+        playSound('work');
+        vibrate([150, 80, 150]);
+        startTicking();
+        updateLiveUI();
+    }
+}
+
+function prevLiveExercise() {
+    if (state.live.exIndex > 0) openLiveAtExercise(state.live.exIndex - 1);
+}
+
+function completeAndNextLiveExercise() {
+    finishCurrentExercise(false);
+}
+
+function finishCurrentExercise(automatic) {
+    const list = liveList();
+    const ex = list[state.live.exIndex];
+
+    if (state.live.isSinglePractice) {
+        closeLiveMode();
+        showToast(`Gata: ${ex ? ex.title : 'exercițiu'}`);
+        if (automatic) { playSound('done'); vibrate([200, 100, 200, 100, 200]); }
+        return;
+    }
+    if (ex) state.completedIds.add(ex.id);
+
+    if (state.live.exIndex < list.length - 1) {
+        openLiveAtExercise(state.live.exIndex + 1);
+        if (automatic) { playSound('done'); vibrate([200, 100, 200, 100, 200]); }
+    } else {
+        closeLiveMode();
+        if (automatic) { playSound('finish'); vibrate([300, 100, 300, 100, 500]); }
+        addHistoryEntry();
+        showToast('Felicitări! Sesiunea a fost salvată în istoric.');
+    }
+}
+
+// ==========================================
+// 8. BIBLIOTECĂ ȘI TEHNICĂ
+// ==========================================
+function filterLibrary(catKey) {
+    state.libraryFilter = catKey;
+    paintSelectors();
+    renderLibrary();
+}
+
+function renderLibrary() {
+    const items = state.libraryFilter === 'toate' ? EXERCISES_DB : EXERCISES_DB.filter(ex => ex.category === state.libraryFilter);
+    $('library-grid').innerHTML = items.map(ex => {
+        const levels = ex.levels.map(l => `<span class="text-[10px] font-semibold px-2 py-0.5 rounded bg-sand-100 text-slatestone-700">${LEVEL_SHORT[l]}</span>`).join('');
+        const uni = ex.unilateralType ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded bg-ochre-500/15 text-ochre-600">Stânga / dreapta</span>` : '';
+        return `<article class="bg-white rounded-2xl border border-sand-200 p-3.5 sm:p-5 shadow-sm flex flex-col gap-2">
+            <div class="flex items-start gap-3">
+                <div class="w-20 h-16 sm:w-28 sm:h-24 rounded-xl bg-sand-50 border border-sand-200 p-1 shrink-0">${getExerciseSVG(ex, false)}</div>
+                <div class="min-w-0 space-y-1">
+                    <span class="block text-[11px] font-semibold text-terracotta-600">${ex.categoryName}</span>
+                    <h3 class="font-bold text-sm sm:text-base leading-snug">${ex.title}</h3>
+                    <div class="flex flex-wrap gap-1">${levels}<span class="text-[10px] font-semibold px-2 py-0.5 rounded bg-terracotta-50 text-terracotta-700">${getEquipmentBadge(ex.equipment)}</span>${uni}</div>
+                </div>
+            </div>
+            <p class="text-xs sm:text-sm text-slatestone-700 leading-relaxed">${ex.description}</p>
+            <p class="text-xs text-sage-700 font-medium">Punct cheie: ${ex.cues}</p>
+            ${stepsDetails(ex, false)}
+            <div class="pt-2 mt-auto border-t border-sand-100 flex items-center justify-between gap-2 text-xs text-slatestone-700">
+                <span class="min-w-0">${setsLabel(ex)}</span>
+                <button type="button" onclick="openLiveSingleExercise('${ex.id}')" class="shrink-0 min-h-[40px] px-3 rounded-xl bg-slatestone-900 text-white font-semibold">Exersează →</button>
+            </div>
+        </article>`;
+    }).join('');
+}
+
+function filterTechnique(topicKey) {
+    state.techFilter = topicKey;
+    paintSelectors();
+    renderTechnique();
+}
+
+function renderTechnique() {
+    const guides = state.techFilter === 'toate' ? TECHNIQUE_GUIDES : TECHNIQUE_GUIDES.filter(g => g.topic === state.techFilter);
+    $('technique-grid').innerHTML = guides.map(item => `
+        <article class="bg-white rounded-2xl border border-sand-200 p-4 sm:p-6 shadow-sm space-y-3">
+            <div class="space-y-1">
+                <span class="inline-block text-[11px] font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-sage-100 text-sage-700">${item.topicLabel}</span>
+                <h3 class="text-base sm:text-lg font-bold pt-1 leading-snug">${item.title}</h3>
+                <p class="text-sm font-medium text-slatestone-800">${item.summary}</p>
+            </div>
+            <ul class="space-y-2 pt-2 border-t border-sand-100">
+                ${item.points.map(pt => `<li class="flex items-start gap-2 text-sm text-slatestone-700 leading-relaxed"><span class="w-1.5 h-1.5 rounded-full bg-terracotta-500 mt-2 shrink-0"></span><span>${pt}</span></li>`).join('')}
+            </ul>
+        </article>`).join('');
+}
+
+// ==========================================
+// 9. ISTORIC
+// ==========================================
+function addHistoryEntry() {
+    const dateStr = new Date().toLocaleDateString('ro-RO', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    state.history.unshift({
+        id: Date.now(),
+        date: dateStr,
+        level: LEVEL_LABELS[state.level],
+        duration: state.duration,
+        exercisesCount: state.currentSession.length,
+        completedCount: state.completedIds.size
+    });
+    storageSet(STORAGE_HISTORY, state.history);
+    updateHistoryUI();
+}
+
+function saveCurrentWorkoutToHistory() {
+    if (state.completedIds.size === 0) {
+        showToast('Marchează mai întâi exercițiile făcute.');
+        return;
+    }
+    addHistoryEntry();
+    showToast('Sesiunea a fost salvată în istoric.');
+}
+
+function clearHistory() {
+    if (!state.history.length) return;
+    if (!confirm('Ștergi tot istoricul de pe acest telefon?')) return;
+    state.history = [];
+    storageSet(STORAGE_HISTORY, state.history);
+    updateHistoryUI();
+    showToast('Istoricul a fost șters.');
+}
+
+function updateHistoryUI() {
+    const count = state.history.length;
+    document.querySelectorAll('.history-count').forEach(el => {
+        el.textContent = count;
+        el.classList.toggle('hidden', count === 0);
+    });
+    $('stat-total-sessions').textContent = count;
+    $('stat-total-minutes').textContent = state.history.reduce((acc, it) => acc + (Number(it.duration) || 0), 0);
+    $('stat-last-level').textContent = count ? state.history[0].level : '—';
+    $('btn-clear-history').classList.toggle('hidden', count === 0);
+
+    const listEl = $('history-list');
+    if (!count) {
+        listEl.innerHTML = `<div class="bg-white rounded-2xl border border-sand-200 p-8 text-center space-y-2">
+            <p class="text-sm font-semibold">Nicio sesiune salvată încă</p>
+            <p class="text-xs text-slatestone-700">Termină o sesiune în modul live sau marchează exercițiile făcute și apasă „Salvează în istoric”.</p>
+        </div>`;
+        return;
+    }
+    listEl.innerHTML = state.history.map(item => `
+        <div class="bg-white rounded-2xl border border-sand-200 p-3.5 flex items-center justify-between gap-3 shadow-sm">
+            <div class="min-w-0 space-y-0.5">
+                <div class="flex items-center gap-2 flex-wrap">
+                    <span class="font-bold text-sm">${escapeHtml(item.level)}</span>
+                    <span class="text-xs px-2 py-0.5 rounded-md bg-sage-100 text-sage-700 font-semibold">${escapeHtml(item.duration)} min</span>
+                </div>
+                <p class="text-xs text-slatestone-700">${escapeHtml(item.completedCount)} din ${escapeHtml(item.exercisesCount)} exerciții</p>
+            </div>
+            <span class="text-xs text-slatestone-700 text-right shrink-0">${escapeHtml(item.date)}</span>
+        </div>`).join('');
+}
+
+function showToast(message) {
+    const container = $('toast-container');
+    const toast = document.createElement('div');
+    toast.className = 'bg-slatestone-900 text-sand-50 px-4 py-3 rounded-xl shadow-md text-sm font-medium max-w-sm w-full text-center transition-opacity duration-300';
+    toast.textContent = message;
+    container.appendChild(toast);
+    setTimeout(() => {
+        toast.classList.add('opacity-0');
+        setTimeout(() => toast.remove(), 300);
+    }, 3200);
+}
+
+// ==========================================
+// 10. INSTALARE (PWA) ȘI OFFLINE
+// ==========================================
+let deferredInstallPrompt = null;
+const isStandalone = () => window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true;
+const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+function openInstallSheet() {
+    $('btn-install-native').classList.toggle('hidden', !deferredInstallPrompt);
+    $('install-sheet').classList.remove('hidden');
+}
+function closeInstallSheet() {
+    $('install-sheet').classList.add('hidden');
+}
+async function triggerNativeInstall() {
+    if (!deferredInstallPrompt) return;
+    deferredInstallPrompt.prompt();
+    try { await deferredInstallPrompt.userChoice; } catch (e) {}
+    deferredInstallPrompt = null;
+    closeInstallSheet();
+    $('btn-install').classList.add('hidden');
+}
+
+window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+    if (!isStandalone()) $('btn-install').classList.remove('hidden');
+});
+window.addEventListener('appinstalled', () => {
+    $('btn-install').classList.add('hidden');
+    showToast('Aplicația a fost instalată.');
+});
+
+// ==========================================
+// 11. INIȚIALIZARE
+// ==========================================
+function bindEvents() {
+    document.querySelectorAll('.level-card').forEach(b => b.addEventListener('click', () => selectLevel(b.dataset.level)));
+    document.querySelectorAll('.eq-chip').forEach(b => b.addEventListener('click', () => toggleEquipment(b.dataset.eq)));
+    document.querySelectorAll('.dur-btn').forEach(b => b.addEventListener('click', () => selectDuration(Number(b.dataset.dur))));
+    document.querySelectorAll('.lib-cat-btn').forEach(b => b.addEventListener('click', () => filterLibrary(b.dataset.cat)));
+    document.querySelectorAll('.tech-btn').forEach(b => b.addEventListener('click', () => filterTechnique(b.dataset.tech)));
+    document.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+
+    window.addEventListener('popstate', () => { if (state.live.isOpen) closeLiveMode(true); });
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            if (state.live.isOpen) closeLiveMode();
+            else closeInstallSheet();
+        } else if (e.key === ' ' && state.live.isOpen) {
+            e.preventDefault();
+            toggleTimer();
+        }
+    });
+    document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible' && state.live.isOpen) {
+            requestWakeLock();
+            if (state.live.isRunning) tick();
+        }
+    });
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    loadState();
+    bindEvents();
+    paintSelectors();
+    switchTab('generator');
+    generateSession(false);
+    renderLibrary();
+    renderTechnique();
+    updateHistoryUI();
+
+    if (isIOS() && !isStandalone()) $('btn-install').classList.remove('hidden');
+
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+        window.addEventListener('load', () => {
+            navigator.serviceWorker.register('sw.js').catch(() => {});
+        });
+    }
+});
+    </script>
+</body>
+</html>
